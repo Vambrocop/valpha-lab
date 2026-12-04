@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-03T21:12:06Z",
+  "generated": "2026-12-04T10:50:22Z",
   "method": "自动发现 Phase 1b：预注册有限候选(日历/反弹/因子)各路由到真统计算 p，经 quality_gate 双栏 BY-FDR(族内+跨族)+三态裁决。全部候选进分母、禁预筛、固定种子。",
-  "caveat": "存活≠未来重演≠可交易；现代已淡=全段过FDR但现代测不到(疑被套利)；**边界不确定**：只换自助/置换的随机种子(数据与方法全不动)，平均有 0.79 条裁决会变、这份存活名单原样复现的概率约 79%——逐条看 mc_survive_prob；检验力不足=样本太小不下结论。因子族 FDR 为**无向双侧**(只问'有无可测边际'、不含方向判断，与 factor_pruning 的方向门控透镜口径不同)。门4样本外待接入。探索性，非预测、非荐股。",
+  "caveat": "存活≠未来重演≠可交易；现代已淡=全段过FDR但现代测不到(疑被套利)；**边界不确定**：只换自助/置换的随机种子(数据与方法全不动)，平均有 0.81 条裁决会变、这份存活名单原样复现的概率约 79%——逐条看 mc_survive_prob；检验力不足=样本太小不下结论。因子族 FDR 为**无向双侧**(只问'有无可测边际'、不含方向判断，与 factor_pruning 的方向门控透镜口径不同)。门4样本外待接入。探索性，非预测、非荐股。",
   "q": 0.1,
   "n_declared": 148,
-  "days_tracked": 123,
+  "days_tracked": 124,
   "summary": {
     "m_total": 148,
     "n_survive_cross": 13,
@@ -18,20 +18,20 @@
   "mc_stability": {
     "K": 2000,
     "seed": 20260916,
-    "mean_changes": 0.79,
+    "mean_changes": 0.81,
     "median_changes": 1,
     "p90_changes": 2,
     "max_changes": 4,
-    "published_set_prob": 0.793,
+    "published_set_prob": 0.789,
     "n_resampled": 148,
     "n_refined": 15,
     "p_refine": 0.05,
     "p_unresolved": 0.1,
     "refine_factor": 10,
-    "seconds_pass1": 137.4,
-    "seconds_pass2": 76.5,
+    "seconds_pass1": 106.2,
+    "seconds_pass2": 60.7,
     "refined": true,
-    "n_unresolved": 2
+    "n_unresolved": 3
   },
   "context_states": {
     "asof": "2026-12-03",
@@ -969,8 +969,8 @@
       "modern_status": "现代仍有效",
       "verdict": "survive",
       "reason": "",
-      "mc_change_prob": 0.013,
-      "mc_survive_prob": 0.987,
+      "mc_change_prob": 0.0115,
+      "mc_survive_prob": 0.9885,
       "mc_refined": true,
       "mc_unresolved": false,
       "mc_unresolved_reason": null
@@ -1115,8 +1115,8 @@
       "modern_status": "现代仍有效",
       "verdict": "survive",
       "reason": "",
-      "mc_change_prob": 0.025,
-      "mc_survive_prob": 0.975,
+      "mc_change_prob": 0.026,
+      "mc_survive_prob": 0.974,
       "mc_refined": true,
       "mc_unresolved": false,
       "mc_unresolved_reason": null
@@ -1230,7 +1230,7 @@
       "modern_status": "现代已淡",
       "verdict": "faded",
       "reason": "全段过跨族FDR但现代段已淡(疑被套利)",
-      "mc_change_prob": 0.026,
+      "mc_change_prob": 0.0255,
       "mc_survive_prob": 0.0,
       "mc_refined": true,
       "mc_unresolved": false,
@@ -1376,8 +1376,8 @@
       "modern_status": "现代仍有效",
       "verdict": "survive",
       "reason": "",
-      "mc_change_prob": 0.0425,
-      "mc_survive_prob": 0.9575,
+      "mc_change_prob": 0.0375,
+      "mc_survive_prob": 0.9625,
       "mc_refined": true,
       "mc_unresolved": false,
       "mc_unresolved_reason": null
@@ -1485,11 +1485,11 @@
       "modern_status": "现代仍有效",
       "verdict": "survive",
       "reason": "",
-      "mc_change_prob": 0.0955,
-      "mc_survive_prob": 0.9045,
+      "mc_change_prob": 0.1085,
+      "mc_survive_prob": 0.8915,
       "mc_refined": true,
-      "mc_unresolved": false,
-      "mc_unresolved_reason": null
+      "mc_unresolved": true,
+      "mc_unresolved_reason": "加算到 10× 精度后，改判概率仍有 11%（2000 次重抽的裁决分布：survive 89% / dead 11% / faded 0%）——这条的边界**本质上**分辨不了，不是算得不够多"
     },
     {
       "candidate_id": "reg_74448026aa",
@@ -1633,7 +1633,7 @@
       "modern_status": "现代已淡",
       "verdict": "dead",
       "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.312,
+      "mc_change_prob": 0.307,
       "mc_survive_prob": 0.0,
       "mc_refined": true,
       "mc_unresolved": true,
@@ -1746,11 +1746,11 @@
       "modern_status": "现代已淡",
       "verdict": "dead",
       "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.2125,
+      "mc_change_prob": 0.2275,
       "mc_survive_prob": 0.0,
       "mc_refined": true,
       "mc_unresolved": true,
-      "mc_unresolved_reason": "加算到 10× 精度后，改判概率仍有 21%（2000 次重抽的裁决分布：dead 79% / faded 21%）——这条的边界**本质上**分辨不了，不是算得不够多"
+      "mc_unresolved_reason": "加算到 10× 精度后，改判概率仍有 23%（2000 次重抽的裁决分布：dead 77% / faded 23%）——这条的边界**本质上**分辨不了，不是算得不够多"
     },
     {
       "candidate_id": "pos_3b1f2f7be5",
@@ -1949,7 +1949,7 @@
       "modern_status": "现代已淡",
       "verdict": "dead",
       "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.0125,
+      "mc_change_prob": 0.0115,
       "mc_survive_prob": 0.0,
       "mc_refined": false,
       "mc_unresolved": false,
@@ -2060,8 +2060,8 @@
       "modern_status": "现代仍有效",
       "verdict": "dead",
       "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.006,
-      "mc_survive_prob": 0.006,
+      "mc_change_prob": 0.004,
+      "mc_survive_prob": 0.004,
       "mc_refined": false,
       "mc_unresolved": false,
       "mc_unresolved_reason": null
@@ -2175,7 +2175,7 @@
       "modern_status": "现代已淡",
       "verdict": "dead",
       "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.0015,
+      "mc_change_prob": 0.001,
       "mc_survive_prob": 0.0,
       "mc_refined": false,
       "mc_unresolved": false,
@@ -2245,7 +2245,7 @@
       "modern_status": "现代已淡",
       "verdict": "dead",
       "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.001,
+      "mc_change_prob": 0.0005,
       "mc_survive_prob": 0.0,
       "mc_refined": false,
       "mc_unresolved": false,
@@ -6660,18 +6660,18 @@
       "candidate_id": "opt_706c7e01ed",
       "family": "options_sentiment",
       "key": "equity_pc_lo_h20",
-      "p": 0.2189,
-      "recent_p": 0.2189,
+      "p": 0.2169,
+      "recent_p": 0.2169,
       "recent_powered": true,
       "mc": {
-        "mc_x": 218,
+        "mc_x": 216,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
         "p_at_floor": false
       },
       "mc_recent": {
-        "mc_x": 218,
+        "mc_x": 216,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
@@ -6680,7 +6680,7 @@
       "windows": [
         {
           "label": "完整",
-          "p": 0.219,
+          "p": 0.217,
           "up_pct": 53,
           "base_pct": 65,
           "diff_pp": -12.6,
@@ -6688,7 +6688,7 @@
         },
         {
           "label": "2000后",
-          "p": 0.219,
+          "p": 0.217,
           "up_pct": 53,
           "base_pct": 65,
           "diff_pp": -12.6,
@@ -6719,7 +6719,7 @@
           "decade": "2020s",
           "up_pct": 71,
           "base_pct": 67,
-          "diff_pp": 4.7,
+          "diff_pp": 4.8,
           "n": 7
         }
       ],
@@ -9480,18 +9480,18 @@
       "candidate_id": "opt_d6053cc7a0",
       "family": "options_sentiment",
       "key": "total_pc_lo_h20",
-      "p": 0.3348,
-      "recent_p": 0.3348,
+      "p": 0.3398,
+      "recent_p": 0.3398,
       "recent_powered": true,
       "mc": {
-        "mc_x": 334,
+        "mc_x": 339,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
         "p_at_floor": false
       },
       "mc_recent": {
-        "mc_x": 334,
+        "mc_x": 339,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
@@ -9500,7 +9500,7 @@
       "windows": [
         {
           "label": "完整",
-          "p": 0.335,
+          "p": 0.34,
           "up_pct": 58,
           "base_pct": 65,
           "diff_pp": -7.1,
@@ -9508,7 +9508,7 @@
         },
         {
           "label": "2000后",
-          "p": 0.335,
+          "p": 0.34,
           "up_pct": 58,
           "base_pct": 65,
           "diff_pp": -7.1,
@@ -9516,7 +9516,7 @@
         },
         {
           "label": "2021后",
-          "p": 0.946,
+          "p": 0.953,
           "up_pct": 64,
           "base_pct": 65,
           "diff_pp": -1.6,
@@ -10050,6 +10050,98 @@
       "mc_unresolved_reason": null
     },
     {
+      "candidate_id": "opt_aad2768b05",
+      "family": "options_sentiment",
+      "key": "total_pc_hi_h20",
+      "p": 0.3898,
+      "recent_p": 0.3898,
+      "recent_powered": true,
+      "mc": {
+        "mc_x": 389,
+        "mc_n": 2000,
+        "mc_kind": "bootstrap",
+        "p_floor": 0.0009995,
+        "p_at_floor": false
+      },
+      "mc_recent": {
+        "mc_x": 389,
+        "mc_n": 2000,
+        "mc_kind": "bootstrap",
+        "p_floor": 0.0009995,
+        "p_at_floor": false
+      },
+      "windows": [
+        {
+          "label": "完整",
+          "p": 0.39,
+          "up_pct": 69,
+          "base_pct": 65,
+          "diff_pp": 3.7,
+          "n": 204
+        },
+        {
+          "label": "2000后",
+          "p": 0.39,
+          "up_pct": 69,
+          "base_pct": 65,
+          "diff_pp": 3.7,
+          "n": 204
+        },
+        {
+          "label": "2021后",
+          "p": 0.958,
+          "up_pct": 65,
+          "base_pct": 65,
+          "diff_pp": -0.1,
+          "n": 63
+        },
+        {
+          "label": "近1年",
+          "p": null,
+          "up_pct": null,
+          "n": 6
+        }
+      ],
+      "decades": [
+        {
+          "decade": "2000s",
+          "up_pct": 46,
+          "base_pct": 53,
+          "diff_pp": -7.0,
+          "n": 13
+        },
+        {
+          "decade": "2010s",
+          "up_pct": 76,
+          "base_pct": 67,
+          "diff_pp": 8.7,
+          "n": 120
+        },
+        {
+          "decade": "2020s",
+          "up_pct": 62,
+          "base_pct": 67,
+          "diff_pp": -4.7,
+          "n": 71
+        }
+      ],
+      "effect": "期权情绪极端状态下未来持有期上涨率 vs 基率",
+      "calib_measured": true,
+      "calib_level": 0.16,
+      "calib_family_covered": true,
+      "survive_cross": false,
+      "survive_cross_bh": false,
+      "survive_family": false,
+      "modern_status": "现代无边际",
+      "verdict": "dead",
+      "reason": "未过跨族 BY-FDR",
+      "mc_change_prob": 0.0,
+      "mc_survive_prob": 0.0,
+      "mc_refined": false,
+      "mc_unresolved": false,
+      "mc_unresolved_reason": null
+    },
+    {
       "candidate_id": "reb_b016e921c3",
       "family": "rebound",
       "key": "p5_h5_sp500",
@@ -10184,98 +10276,6 @@
       "effect": "触发日后持有期上涨率 vs 基率",
       "calib_measured": true,
       "calib_level": 0.1569,
-      "calib_family_covered": true,
-      "survive_cross": false,
-      "survive_cross_bh": false,
-      "survive_family": false,
-      "modern_status": "现代无边际",
-      "verdict": "dead",
-      "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.0,
-      "mc_survive_prob": 0.0,
-      "mc_refined": false,
-      "mc_unresolved": false,
-      "mc_unresolved_reason": null
-    },
-    {
-      "candidate_id": "opt_aad2768b05",
-      "family": "options_sentiment",
-      "key": "total_pc_hi_h20",
-      "p": 0.3988,
-      "recent_p": 0.3988,
-      "recent_powered": true,
-      "mc": {
-        "mc_x": 398,
-        "mc_n": 2000,
-        "mc_kind": "bootstrap",
-        "p_floor": 0.0009995,
-        "p_at_floor": false
-      },
-      "mc_recent": {
-        "mc_x": 398,
-        "mc_n": 2000,
-        "mc_kind": "bootstrap",
-        "p_floor": 0.0009995,
-        "p_at_floor": false
-      },
-      "windows": [
-        {
-          "label": "完整",
-          "p": 0.399,
-          "up_pct": 69,
-          "base_pct": 65,
-          "diff_pp": 3.7,
-          "n": 204
-        },
-        {
-          "label": "2000后",
-          "p": 0.399,
-          "up_pct": 69,
-          "base_pct": 65,
-          "diff_pp": 3.7,
-          "n": 204
-        },
-        {
-          "label": "2021后",
-          "p": 0.972,
-          "up_pct": 65,
-          "base_pct": 65,
-          "diff_pp": -0.2,
-          "n": 63
-        },
-        {
-          "label": "近1年",
-          "p": null,
-          "up_pct": null,
-          "n": 6
-        }
-      ],
-      "decades": [
-        {
-          "decade": "2000s",
-          "up_pct": 46,
-          "base_pct": 53,
-          "diff_pp": -7.0,
-          "n": 13
-        },
-        {
-          "decade": "2010s",
-          "up_pct": 76,
-          "base_pct": 67,
-          "diff_pp": 8.7,
-          "n": 120
-        },
-        {
-          "decade": "2020s",
-          "up_pct": 62,
-          "base_pct": 67,
-          "diff_pp": -4.7,
-          "n": 71
-        }
-      ],
-      "effect": "期权情绪极端状态下未来持有期上涨率 vs 基率",
-      "calib_measured": true,
-      "calib_level": 0.16,
       "calib_family_covered": true,
       "survive_cross": false,
       "survive_cross_bh": false,
@@ -12231,18 +12231,18 @@
       "candidate_id": "opt_f09bd225c9",
       "family": "options_sentiment",
       "key": "equity_pc_hi_h10",
-      "p": 0.5917,
-      "recent_p": 0.5917,
+      "p": 0.5997,
+      "recent_p": 0.5997,
       "recent_powered": true,
       "mc": {
-        "mc_x": 591,
+        "mc_x": 599,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
         "p_at_floor": false
       },
       "mc_recent": {
-        "mc_x": 591,
+        "mc_x": 599,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
@@ -12251,7 +12251,7 @@
       "windows": [
         {
           "label": "完整",
-          "p": 0.592,
+          "p": 0.6,
           "up_pct": 60,
           "base_pct": 62,
           "diff_pp": -2.2,
@@ -12259,7 +12259,7 @@
         },
         {
           "label": "2000后",
-          "p": 0.592,
+          "p": 0.6,
           "up_pct": 60,
           "base_pct": 62,
           "diff_pp": -2.2,
@@ -12267,7 +12267,7 @@
         },
         {
           "label": "2021后",
-          "p": 0.629,
+          "p": 0.612,
           "up_pct": 57,
           "base_pct": 61,
           "diff_pp": -3.3,
@@ -12275,10 +12275,10 @@
         },
         {
           "label": "近1年",
-          "p": 0.48,
+          "p": 0.503,
           "up_pct": 62,
           "base_pct": 53,
-          "diff_pp": 8.9,
+          "diff_pp": 8.8,
           "n": 13
         }
       ],
@@ -12301,7 +12301,7 @@
           "decade": "2020s",
           "up_pct": 56,
           "base_pct": 62,
-          "diff_pp": -6.8,
+          "diff_pp": -6.9,
           "n": 90
         }
       ],
@@ -13006,18 +13006,18 @@
       "candidate_id": "opt_13e0620c3f",
       "family": "options_sentiment",
       "key": "total_pc_lo_h10",
-      "p": 0.7026,
-      "recent_p": 0.7026,
+      "p": 0.7106,
+      "recent_p": 0.7106,
       "recent_powered": true,
       "mc": {
-        "mc_x": 702,
+        "mc_x": 710,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
         "p_at_floor": false
       },
       "mc_recent": {
-        "mc_x": 702,
+        "mc_x": 710,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
@@ -13026,7 +13026,7 @@
       "windows": [
         {
           "label": "完整",
-          "p": 0.703,
+          "p": 0.711,
           "up_pct": 65,
           "base_pct": 62,
           "diff_pp": 2.7,
@@ -13034,7 +13034,7 @@
         },
         {
           "label": "2000后",
-          "p": 0.703,
+          "p": 0.711,
           "up_pct": 65,
           "base_pct": 62,
           "diff_pp": 2.7,
@@ -13042,7 +13042,7 @@
         },
         {
           "label": "2021后",
-          "p": 0.9,
+          "p": 0.875,
           "up_pct": 64,
           "base_pct": 61,
           "diff_pp": 2.8,
@@ -13074,7 +13074,7 @@
           "decade": "2020s",
           "up_pct": 57,
           "base_pct": 62,
-          "diff_pp": -5.2,
+          "diff_pp": -5.3,
           "n": 14
         }
       ],
@@ -13533,89 +13533,6 @@
       "effect": "连跌N天后持有期上涨率 vs 基率",
       "calib_measured": true,
       "calib_level": 0.095,
-      "calib_family_covered": true,
-      "survive_cross": false,
-      "survive_cross_bh": false,
-      "survive_family": false,
-      "modern_status": "现代无边际",
-      "verdict": "dead",
-      "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.0,
-      "mc_survive_prob": 0.0,
-      "mc_refined": false,
-      "mc_unresolved": false,
-      "mc_unresolved_reason": null
-    },
-    {
-      "candidate_id": "opt_c8998dbbe6",
-      "family": "options_sentiment",
-      "key": "equity_pc_lo_h10",
-      "p": 0.7856,
-      "recent_p": 0.7856,
-      "recent_powered": true,
-      "mc": {
-        "mc_x": 785,
-        "mc_n": 2000,
-        "mc_kind": "bootstrap",
-        "p_floor": 0.0009995,
-        "p_at_floor": false
-      },
-      "mc_recent": {
-        "mc_x": 785,
-        "mc_n": 2000,
-        "mc_kind": "bootstrap",
-        "p_floor": 0.0009995,
-        "p_at_floor": false
-      },
-      "windows": [
-        {
-          "label": "完整",
-          "p": 0.786,
-          "up_pct": 64,
-          "base_pct": 62,
-          "diff_pp": 2.0,
-          "n": 36
-        },
-        {
-          "label": "2000后",
-          "p": 0.786,
-          "up_pct": 64,
-          "base_pct": 62,
-          "diff_pp": 2.0,
-          "n": 36
-        },
-        {
-          "label": "2021后",
-          "p": null,
-          "up_pct": null,
-          "n": 4
-        },
-        {
-          "label": "近1年",
-          "p": null,
-          "up_pct": null,
-          "n": 3
-        }
-      ],
-      "decades": [
-        {
-          "decade": "2010s",
-          "up_pct": 72,
-          "base_pct": 64,
-          "diff_pp": 8.1,
-          "n": 25
-        },
-        {
-          "decade": "2020s",
-          "up_pct": 43,
-          "base_pct": 62,
-          "diff_pp": -19.5,
-          "n": 7
-        }
-      ],
-      "effect": "期权情绪极端状态下未来持有期上涨率 vs 基率",
-      "calib_measured": true,
-      "calib_level": 0.14,
       "calib_family_covered": true,
       "survive_cross": false,
       "survive_cross_bh": false,
@@ -14327,6 +14244,89 @@
       "mc_unresolved_reason": null
     },
     {
+      "candidate_id": "opt_c8998dbbe6",
+      "family": "options_sentiment",
+      "key": "equity_pc_lo_h10",
+      "p": 0.8256,
+      "recent_p": 0.8256,
+      "recent_powered": true,
+      "mc": {
+        "mc_x": 825,
+        "mc_n": 2000,
+        "mc_kind": "bootstrap",
+        "p_floor": 0.0009995,
+        "p_at_floor": false
+      },
+      "mc_recent": {
+        "mc_x": 825,
+        "mc_n": 2000,
+        "mc_kind": "bootstrap",
+        "p_floor": 0.0009995,
+        "p_at_floor": false
+      },
+      "windows": [
+        {
+          "label": "完整",
+          "p": 0.826,
+          "up_pct": 64,
+          "base_pct": 62,
+          "diff_pp": 2.0,
+          "n": 36
+        },
+        {
+          "label": "2000后",
+          "p": 0.826,
+          "up_pct": 64,
+          "base_pct": 62,
+          "diff_pp": 2.0,
+          "n": 36
+        },
+        {
+          "label": "2021后",
+          "p": null,
+          "up_pct": null,
+          "n": 4
+        },
+        {
+          "label": "近1年",
+          "p": null,
+          "up_pct": null,
+          "n": 3
+        }
+      ],
+      "decades": [
+        {
+          "decade": "2010s",
+          "up_pct": 72,
+          "base_pct": 64,
+          "diff_pp": 8.1,
+          "n": 25
+        },
+        {
+          "decade": "2020s",
+          "up_pct": 43,
+          "base_pct": 62,
+          "diff_pp": -19.5,
+          "n": 7
+        }
+      ],
+      "effect": "期权情绪极端状态下未来持有期上涨率 vs 基率",
+      "calib_measured": true,
+      "calib_level": 0.14,
+      "calib_family_covered": true,
+      "survive_cross": false,
+      "survive_cross_bh": false,
+      "survive_family": false,
+      "modern_status": "现代无边际",
+      "verdict": "dead",
+      "reason": "未过跨族 BY-FDR",
+      "mc_change_prob": 0.0,
+      "mc_survive_prob": 0.0,
+      "mc_refined": false,
+      "mc_unresolved": false,
+      "mc_unresolved_reason": null
+    },
+    {
       "candidate_id": "fac_cc60102eac",
       "family": "factor",
       "key": "dxy_falling",
@@ -14402,18 +14402,18 @@
       "candidate_id": "opt_2bdac60949",
       "family": "options_sentiment",
       "key": "total_pc_hi_h10",
-      "p": 0.8336,
-      "recent_p": 0.8336,
+      "p": 0.8506,
+      "recent_p": 0.8506,
       "recent_powered": true,
       "mc": {
-        "mc_x": 833,
+        "mc_x": 850,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
         "p_at_floor": false
       },
       "mc_recent": {
-        "mc_x": 833,
+        "mc_x": 850,
         "mc_n": 2000,
         "mc_kind": "bootstrap",
         "p_floor": 0.0009995,
@@ -14422,7 +14422,7 @@
       "windows": [
         {
           "label": "完整",
-          "p": 0.834,
+          "p": 0.851,
           "up_pct": 61,
           "base_pct": 62,
           "diff_pp": -0.9,
@@ -14430,7 +14430,7 @@
         },
         {
           "label": "2000后",
-          "p": 0.834,
+          "p": 0.851,
           "up_pct": 61,
           "base_pct": 62,
           "diff_pp": -0.9,
@@ -14438,7 +14438,7 @@
         },
         {
           "label": "2021后",
-          "p": 0.548,
+          "p": 0.534,
           "up_pct": 56,
           "base_pct": 61,
           "diff_pp": -4.6,
@@ -15310,6 +15310,100 @@
       "mc_unresolved_reason": null
     },
     {
+      "candidate_id": "opt_6b7c040f34",
+      "family": "options_sentiment",
+      "key": "equity_pc_hi_h20",
+      "p": 0.9345,
+      "recent_p": 0.9345,
+      "recent_powered": true,
+      "mc": {
+        "mc_x": 934,
+        "mc_n": 2000,
+        "mc_kind": "bootstrap",
+        "p_floor": 0.0009995,
+        "p_at_floor": false
+      },
+      "mc_recent": {
+        "mc_x": 934,
+        "mc_n": 2000,
+        "mc_kind": "bootstrap",
+        "p_floor": 0.0009995,
+        "p_at_floor": false
+      },
+      "windows": [
+        {
+          "label": "完整",
+          "p": 0.934,
+          "up_pct": 66,
+          "base_pct": 65,
+          "diff_pp": 0.3,
+          "n": 210
+        },
+        {
+          "label": "2000后",
+          "p": 0.934,
+          "up_pct": 66,
+          "base_pct": 65,
+          "diff_pp": 0.3,
+          "n": 210
+        },
+        {
+          "label": "2021后",
+          "p": 0.851,
+          "up_pct": 63,
+          "base_pct": 65,
+          "diff_pp": -1.9,
+          "n": 79
+        },
+        {
+          "label": "近1年",
+          "p": 0.091,
+          "up_pct": 83,
+          "base_pct": 60,
+          "diff_pp": 23.8,
+          "n": 12
+        }
+      ],
+      "decades": [
+        {
+          "decade": "2000s",
+          "up_pct": 52,
+          "base_pct": 53,
+          "diff_pp": -0.7,
+          "n": 21
+        },
+        {
+          "decade": "2010s",
+          "up_pct": 71,
+          "base_pct": 67,
+          "diff_pp": 3.8,
+          "n": 100
+        },
+        {
+          "decade": "2020s",
+          "up_pct": 63,
+          "base_pct": 67,
+          "diff_pp": -3.7,
+          "n": 89
+        }
+      ],
+      "effect": "期权情绪极端状态下未来持有期上涨率 vs 基率",
+      "calib_measured": true,
+      "calib_level": 0.2025,
+      "calib_family_covered": true,
+      "survive_cross": false,
+      "survive_cross_bh": false,
+      "survive_family": false,
+      "modern_status": "现代无边际",
+      "verdict": "dead",
+      "reason": "未过跨族 BY-FDR",
+      "mc_change_prob": 0.0,
+      "mc_survive_prob": 0.0,
+      "mc_refined": false,
+      "mc_unresolved": false,
+      "mc_unresolved_reason": null
+    },
+    {
       "candidate_id": "cal_02b889c7e0",
       "family": "calendar",
       "key": "monthof_8_sp500",
@@ -15701,100 +15795,6 @@
       "effect": "触发日后持有期上涨率 vs 基率",
       "calib_measured": true,
       "calib_level": 0.14,
-      "calib_family_covered": true,
-      "survive_cross": false,
-      "survive_cross_bh": false,
-      "survive_family": false,
-      "modern_status": "现代无边际",
-      "verdict": "dead",
-      "reason": "未过跨族 BY-FDR",
-      "mc_change_prob": 0.0,
-      "mc_survive_prob": 0.0,
-      "mc_refined": false,
-      "mc_unresolved": false,
-      "mc_unresolved_reason": null
-    },
-    {
-      "candidate_id": "opt_6b7c040f34",
-      "family": "options_sentiment",
-      "key": "equity_pc_hi_h20",
-      "p": 0.9745,
-      "recent_p": 0.9745,
-      "recent_powered": true,
-      "mc": {
-        "mc_x": 974,
-        "mc_n": 2000,
-        "mc_kind": "bootstrap",
-        "p_floor": 0.0009995,
-        "p_at_floor": false
-      },
-      "mc_recent": {
-        "mc_x": 974,
-        "mc_n": 2000,
-        "mc_kind": "bootstrap",
-        "p_floor": 0.0009995,
-        "p_at_floor": false
-      },
-      "windows": [
-        {
-          "label": "完整",
-          "p": 0.975,
-          "up_pct": 66,
-          "base_pct": 65,
-          "diff_pp": 0.3,
-          "n": 210
-        },
-        {
-          "label": "2000后",
-          "p": 0.975,
-          "up_pct": 66,
-          "base_pct": 65,
-          "diff_pp": 0.3,
-          "n": 210
-        },
-        {
-          "label": "2021后",
-          "p": 0.855,
-          "up_pct": 63,
-          "base_pct": 65,
-          "diff_pp": -2.0,
-          "n": 79
-        },
-        {
-          "label": "近1年",
-          "p": 0.093,
-          "up_pct": 83,
-          "base_pct": 60,
-          "diff_pp": 23.6,
-          "n": 12
-        }
-      ],
-      "decades": [
-        {
-          "decade": "2000s",
-          "up_pct": 52,
-          "base_pct": 53,
-          "diff_pp": -0.7,
-          "n": 21
-        },
-        {
-          "decade": "2010s",
-          "up_pct": 71,
-          "base_pct": 67,
-          "diff_pp": 3.8,
-          "n": 100
-        },
-        {
-          "decade": "2020s",
-          "up_pct": 63,
-          "base_pct": 67,
-          "diff_pp": -3.8,
-          "n": 89
-        }
-      ],
-      "effect": "期权情绪极端状态下未来持有期上涨率 vs 基率",
-      "calib_measured": true,
-      "calib_level": 0.2025,
       "calib_family_covered": true,
       "survive_cross": false,
       "survive_cross_bh": false,
