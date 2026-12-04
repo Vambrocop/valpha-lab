@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-04T10:51:10Z",
+  "generated": "2026-12-04T21:24:42Z",
   "date_range": [
     "2014-10-15",
-    "2026-12-03"
+    "2026-12-04"
   ],
-  "n_days": 3052,
+  "n_days": 3053,
   "signal": "BTC 20日动量，阈值 ±5%；前向 20 日",
   "conditional": {
     "base": {
-      "n": 3032,
+      "n": 3033,
       "mean_pct": 1.27,
       "up_rate": 65.7,
       "p10": -5.42,
@@ -35,40 +35,40 @@
       "pct_neg": 37.2
     },
     "neg": {
-      "n": 922,
+      "n": 923,
       "mean_pct": 0.68,
-      "up_rate": 58.5,
+      "up_rate": 58.4,
       "p10": -6.86,
       "p90": 6.75,
       "worst": -17.78,
-      "pct_neg": 41.5
+      "pct_neg": 41.6
     }
   },
-  "cond_pos_minus_neg_uprate_pp": 13.8,
+  "cond_pos_minus_neg_uprate_pp": 13.9,
   "control_nasdaq_own_mom": {
-    "pos_minus_neg_uprate_pp": 10.3,
-    "btc_incremental_pp": 3.5
+    "pos_minus_neg_uprate_pp": 10.5,
+    "btc_incremental_pp": 3.4
   },
   "backtest": {
     "rule": "BTC动量<-5%→空仓，否则满仓纳指；次日生效；单边成本 5bps",
     "cost_bps": 5.0,
     "n_switches": 219,
-    "time_in_market_pct": 69.2,
+    "time_in_market_pct": 69.1,
     "strategy": {
       "total_return_pct": 334.3,
-      "cagr_pct": 12.87,
+      "cagr_pct": 12.86,
       "sharpe": 0.88,
       "max_dd_pct": -29.5
     },
     "buyhold": {
-      "total_return_pct": 486.0,
-      "cagr_pct": 15.69,
-      "sharpe": 0.79,
+      "total_return_pct": 472.2,
+      "cagr_pct": 15.46,
+      "sharpe": 0.78,
       "max_dd_pct": -36.4
     },
-    "excess_cagr_pp": -2.82,
+    "excess_cagr_pp": -2.6,
     "dd_shallower_pp": 6.9,
-    "sharpe_diff": 0.09
+    "sharpe_diff": 0.1
   },
   "regimes": [
     {
@@ -97,14 +97,14 @@
     },
     {
       "period": "2024-2026",
-      "n": 734,
-      "cond_pos_minus_neg_uprate_pp": 26.8,
-      "strat_cagr_pct": 15.41,
-      "buyhold_cagr_pct": 18.73,
+      "n": 735,
+      "cond_pos_minus_neg_uprate_pp": 27.0,
+      "strat_cagr_pct": 15.4,
+      "buyhold_cagr_pct": 17.74,
       "edge_holds": true
     }
   ],
-  "verdict": "信号真·风险取舍：方向同号 4/4 段(其中 3 段优势≥5pp；早段约3pp接近噪声、强度随期递增)；裸 overlay 让出 2.82pp 年化，换 Sharpe 0.88 vs 0.79、回撤 -29.5% vs -36.4%(浅 6.9pp)——但属单一历史路径、无置信区间，可能不重复。要风险调整收益的可参考，要最大绝对收益的死拿更好。已对照纳指自身20日动量(同口径差 10.3pp)：BTC 多给约 3.5pp 增量、不只是大盘动量代理",
-  "verdict_en": "Signal is real, but it is a risk trade-off: same sign in 4/4 regime segments (3 with an edge ≥5pp; the earliest segment is ~3pp and close to noise, strength increases over time); the naive overlay gives up 2.82pp of annualised return in exchange for Sharpe 0.88 vs 0.79, drawdown -29.5% vs -36.4% (6.9pp shallower) — but this is a single historical path with no confidence interval; it may not repeat. Worth a look if you optimise risk-adjusted return; if you want maximum absolute return, just hold. Controlled for NASDAQ's own 20-day momentum (same-basis gap 10.3pp): BTC adds about 3.5pp on top — not merely a proxy for broad-market momentum",
-  "caveat": "出格区·把红线此前剥掉的方向亮出来诚实检验。非荐股、非保证、会错、过去≠未来；BTC 与纳指同属高风险资产，相关≠因果；已对照纳指自身20日动量(同口径差 10.3pp)：BTC 多给约 3.5pp 增量、不只是大盘动量代理；Sharpe/回撤改善属单一历史路径、无置信区间；FRAGILE(符号一致性0.8)→ 看体制段。每跑 append 计分。"
+  "verdict": "信号真·风险取舍：方向同号 4/4 段(其中 3 段优势≥5pp；早段约3pp接近噪声、强度随期递增)；裸 overlay 让出 2.6pp 年化，换 Sharpe 0.88 vs 0.78、回撤 -29.5% vs -36.4%(浅 6.9pp)——但属单一历史路径、无置信区间，可能不重复。要风险调整收益的可参考，要最大绝对收益的死拿更好。已对照纳指自身20日动量(同口径差 10.5pp)：BTC 多给约 3.4pp 增量、不只是大盘动量代理",
+  "verdict_en": "Signal is real, but it is a risk trade-off: same sign in 4/4 regime segments (3 with an edge ≥5pp; the earliest segment is ~3pp and close to noise, strength increases over time); the naive overlay gives up 2.6pp of annualised return in exchange for Sharpe 0.88 vs 0.78, drawdown -29.5% vs -36.4% (6.9pp shallower) — but this is a single historical path with no confidence interval; it may not repeat. Worth a look if you optimise risk-adjusted return; if you want maximum absolute return, just hold. Controlled for NASDAQ's own 20-day momentum (same-basis gap 10.5pp): BTC adds about 3.4pp on top — not merely a proxy for broad-market momentum",
+  "caveat": "出格区·把红线此前剥掉的方向亮出来诚实检验。非荐股、非保证、会错、过去≠未来；BTC 与纳指同属高风险资产，相关≠因果；已对照纳指自身20日动量(同口径差 10.5pp)：BTC 多给约 3.4pp 增量、不只是大盘动量代理；Sharpe/回撤改善属单一历史路径、无置信区间；FRAGILE(符号一致性0.8)→ 看体制段。每跑 append 计分。"
 }
