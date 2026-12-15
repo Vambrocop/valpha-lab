@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:31:34Z",
+  "generated": "2026-12-15T15:40:51Z",
   "caveat": "这是个股的**风险画像**，描述它历史上是什么样——**不预测涨跌、不荐股、不给买卖点**。年化波动=历史日收益波动；最深回撤=历史峰到谷最大跌幅（可能极深，提示风险非机会）；β=对纳指的敏感度（>1 比大盘更颠，<1 更稳），是风险特征不是收益承诺。数据不足的票如实标注。",
   "benchmark": "NASDAQ",
   "min_days": 250,
@@ -15,9 +15,9 @@
   "tickers": {
     "AAPL": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 38.1,
       "max_drawdown_pct": -81.8,
       "beta_nasdaq": 0.98,
@@ -46,36 +46,36 @@
         "r2_pct": 41.0,
         "idiosyncratic_pct": 59.0,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.005994,
+            "p_value": 0.001998,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.014,
-              0.014
+              0.021,
+              0.016
             ],
             "split_half_stable": false,
-            "recent_p": 0.3606,
+            "recent_p": 0.3806,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.0432,
+            "q_value": 0.036,
             "verdict": "data_snoop"
           },
           {
-            "p_value": 0.201798,
+            "p_value": 0.197802,
             "min_group_n": 27,
             "min_group_n_half": 13,
             "split_half_p": [
               0.7702,
-              0.1109
+              0.1079
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -84,7 +84,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.3848,
+            "q_value": 0.374,
             "verdict": "inconclusive"
           }
         ],
@@ -140,20 +140,20 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
+        "asof": "2026-12-15",
         "vol_now_pct": 21.8,
-        "vol_percentile": 20.6,
+        "vol_percentile": 20.7,
         "high_vol": false,
-        "corr_now": 0.41,
-        "corr_percentile": 10.6,
+        "corr_now": 0.39,
+        "corr_percentile": 9.7,
         "decoupled": false
       }
     },
     "MSFT": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 30.2,
       "max_drawdown_pct": -68.7,
       "beta_nasdaq": 0.91,
@@ -182,27 +182,27 @@
         "r2_pct": 55.6,
         "idiosyncratic_pct": 44.4,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.664336,
+            "p_value": 0.688312,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.2328,
-              0.6264
+              0.2018,
+              0.6174
             ],
             "split_half_stable": false,
-            "recent_p": 0.7922,
+            "recent_p": 0.8082,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.7715,
+            "q_value": 0.7845,
             "verdict": "rejected"
           },
           {
@@ -220,7 +220,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.3126,
+            "q_value": 0.2949,
             "verdict": "inconclusive"
           }
         ],
@@ -258,7 +258,7 @@
             "p10_pct": -6.12,
             "p90_pct": 7.41,
             "worst_pct": -21.73,
-            "best_pct": 23.33,
+            "best_pct": 23.32,
             "pct_negative": 41.8
           },
           {
@@ -276,20 +276,20 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 32.2,
-        "vol_percentile": 75.7,
+        "asof": "2026-12-15",
+        "vol_now_pct": 32.0,
+        "vol_percentile": 74.9,
         "high_vol": false,
-        "corr_now": 0.54,
-        "corr_percentile": 16.0,
+        "corr_now": 0.53,
+        "corr_percentile": 15.0,
         "decoupled": false
       }
     },
     "GOOGL": {
       "status": "ok",
-      "n_days": 5616,
+      "n_days": 5617,
       "start": "2004-08-19",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 30.9,
       "max_drawdown_pct": -65.3,
       "beta_nasdaq": 0.98,
@@ -318,27 +318,27 @@
         "r2_pct": 46.9,
         "idiosyncratic_pct": 53.1,
         "status": "ok",
-        "n_obs": 5615
+        "n_obs": 5616
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.629371,
+            "p_value": 0.634366,
             "min_group_n": 1053,
             "min_group_n_half": 526,
             "split_half_p": [
-              0.7313,
-              0.4805
+              0.7153,
+              0.4985
             ],
             "split_half_stable": false,
-            "recent_p": 0.3616,
+            "recent_p": 0.3706,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.7552,
+            "q_value": 0.7612,
             "verdict": "rejected"
           },
           {
@@ -399,33 +399,33 @@
           },
           {
             "horizon": 20,
-            "n": 278,
-            "median_pct": 1.2,
-            "p10_pct": -11.35,
-            "p90_pct": 13.99,
+            "n": 279,
+            "median_pct": 1.17,
+            "p10_pct": -11.34,
+            "p90_pct": 13.98,
             "worst_pct": -25.76,
             "best_pct": 26.59,
-            "pct_negative": 46.0
+            "pct_negative": 46.2
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 41.8,
-        "vol_percentile": 89.9,
+        "asof": "2026-12-15",
+        "vol_now_pct": 41.6,
+        "vol_percentile": 89.5,
         "high_vol": false,
         "corr_now": 0.62,
-        "corr_percentile": 33.5,
+        "corr_percentile": 32.4,
         "decoupled": false
       }
     },
     "AMZN": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 48.5,
       "max_drawdown_pct": -93.3,
       "beta_nasdaq": 1.15,
@@ -440,7 +440,7 @@
           {
             "level": 0.99,
             "var_pct": 8.23,
-            "es_pct": 11.5
+            "es_pct": 11.49
           },
           {
             "level": 0.999,
@@ -454,27 +454,27 @@
         "r2_pct": 34.8,
         "idiosyncratic_pct": 65.2,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.863137,
+            "p_value": 0.849151,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.9171,
-              0.6973
+              0.9081,
+              0.6983
             ],
             "split_half_stable": false,
-            "recent_p": 0.7592,
+            "recent_p": 0.7882,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.8631,
+            "q_value": 0.8521,
             "verdict": "rejected"
           },
           {
@@ -548,20 +548,20 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 35.8,
-        "vol_percentile": 51.2,
+        "asof": "2026-12-15",
+        "vol_now_pct": 35.6,
+        "vol_percentile": 50.9,
         "high_vol": false,
         "corr_now": 0.69,
-        "corr_percentile": 61.7,
+        "corr_percentile": 60.8,
         "decoupled": false
       }
     },
     "NVDA": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 58.9,
       "max_drawdown_pct": -89.7,
       "beta_nasdaq": 1.55,
@@ -590,27 +590,27 @@
         "r2_pct": 42.8,
         "idiosyncratic_pct": 57.2,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.816184,
+            "p_value": 0.824176,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.984,
-              0.4236
+              0.978,
+              0.4106
             ],
             "split_half_stable": false,
-            "recent_p": 0.1678,
+            "recent_p": 0.2098,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.8631,
+            "q_value": 0.8521,
             "verdict": "rejected"
           },
           {
@@ -619,7 +619,7 @@
             "min_group_n_half": 13,
             "split_half_p": [
               0.2997,
-              0.1369
+              0.1329
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -628,7 +628,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.3126,
+            "q_value": 0.3071,
             "verdict": "inconclusive"
           }
         ],
@@ -667,7 +667,7 @@
             "p90_pct": 16.77,
             "worst_pct": -33.53,
             "best_pct": 73.11,
-            "pct_negative": 45.0
+            "pct_negative": 45.3
           },
           {
             "horizon": 20,
@@ -677,34 +677,34 @@
             "p90_pct": 31.54,
             "worst_pct": -50.64,
             "best_pct": 118.88,
-            "pct_negative": 43.4
+            "pct_negative": 43.7
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 84.8,
-        "vol_percentile": 89.3,
+        "asof": "2026-12-15",
+        "vol_now_pct": 84.6,
+        "vol_percentile": 89.2,
         "high_vol": false,
         "corr_now": 0.79,
-        "corr_percentile": 83.4,
+        "corr_percentile": 83.3,
         "decoupled": false
       }
     },
     "META": {
       "status": "ok",
-      "n_days": 3664,
+      "n_days": 3665,
       "start": "2012-05-18",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 40.0,
       "max_drawdown_pct": -76.7,
       "beta_nasdaq": 1.18,
       "name": "Meta",
       "evt": {
         "status": "ok",
-        "xi": 0.338,
+        "xi": 0.337,
         "tail": "厚尾(ξ>0,极端损失比指数更重)",
         "extremal_index": 0.582,
         "n_exceed": 184,
@@ -712,12 +712,12 @@
           {
             "level": 0.99,
             "var_pct": 6.34,
-            "es_pct": 9.59
+            "es_pct": 9.58
           },
           {
             "level": 0.999,
-            "var_pct": 13.84,
-            "es_pct": 20.91
+            "var_pct": 13.83,
+            "es_pct": 20.88
           }
         ]
       },
@@ -726,36 +726,36 @@
         "r2_pct": 36.3,
         "idiosyncratic_pct": 63.7,
         "status": "ok",
-        "n_obs": 3663
+        "n_obs": 3664
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.161838,
+            "p_value": 0.153846,
             "min_group_n": 689,
             "min_group_n_half": 344,
             "split_half_p": [
-              0.023,
-              0.6234
+              0.021,
+              0.6314
             ],
             "split_half_stable": false,
-            "recent_p": 0.6543,
+            "recent_p": 0.6923,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.3848,
+            "q_value": 0.374,
             "verdict": "rejected"
           },
           {
-            "p_value": 0.26973,
+            "p_value": 0.271728,
             "min_group_n": 14,
             "min_group_n_half": 7,
             "split_half_p": [
               0.4016,
-              0.5465
+              0.5485
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -764,7 +764,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.4624,
+            "q_value": 0.4658,
             "verdict": "inconclusive"
           }
         ],
@@ -787,13 +787,13 @@
         "distribution": [
           {
             "horizon": 1,
-            "n": 183,
-            "median_pct": 0.06,
-            "p10_pct": -3.71,
+            "n": 184,
+            "median_pct": 0.07,
+            "p10_pct": -3.7,
             "p90_pct": 3.21,
             "worst_pct": -24.56,
-            "best_pct": 10.24,
-            "pct_negative": 48.6
+            "best_pct": 10.23,
+            "pct_negative": 48.4
           },
           {
             "horizon": 5,
@@ -820,27 +820,27 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 50.1,
-        "vol_percentile": 83.2,
+        "asof": "2026-12-15",
+        "vol_now_pct": 44.3,
+        "vol_percentile": 73.0,
         "high_vol": false,
         "corr_now": 0.58,
-        "corr_percentile": 30.1,
+        "corr_percentile": 29.0,
         "decoupled": false
       }
     },
     "TSLA": {
       "status": "ok",
-      "n_days": 4141,
+      "n_days": 4142,
       "start": "2010-06-29",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 57.3,
       "max_drawdown_pct": -73.6,
       "beta_nasdaq": 1.48,
       "name": "特斯拉",
       "evt": {
         "status": "ok",
-        "xi": 0.08,
+        "xi": 0.079,
         "tail": "厚尾(ξ>0,极端损失比指数更重)",
         "extremal_index": 0.725,
         "n_exceed": 207,
@@ -852,8 +852,8 @@
           },
           {
             "level": 0.999,
-            "var_pct": 16.66,
-            "es_pct": 20.38
+            "var_pct": 16.65,
+            "es_pct": 20.37
           }
         ]
       },
@@ -862,21 +862,21 @@
         "r2_pct": 28.4,
         "idiosyncratic_pct": 71.6,
         "status": "ok",
-        "n_obs": 4140
+        "n_obs": 4141
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.005994,
+            "p_value": 0.003996,
             "min_group_n": 776,
             "min_group_n_half": 386,
             "split_half_p": [
-              0.4635,
+              0.4585,
               0.001
             ],
             "split_half_stable": false,
-            "recent_p": 0.023,
+            "recent_p": 0.017,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
@@ -886,7 +886,7 @@
             "verdict": "data_snoop"
           },
           {
-            "p_value": 0.849151,
+            "p_value": 0.852148,
             "min_group_n": 16,
             "min_group_n_half": 8,
             "split_half_p": [
@@ -900,7 +900,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.8631,
+            "q_value": 0.8521,
             "verdict": "inconclusive"
           }
         ],
@@ -923,53 +923,53 @@
         "distribution": [
           {
             "horizon": 1,
-            "n": 207,
-            "median_pct": 0.53,
-            "p10_pct": -4.08,
-            "p90_pct": 5.13,
+            "n": 208,
+            "median_pct": 0.56,
+            "p10_pct": -4.07,
+            "p90_pct": 5.28,
             "worst_pct": -16.09,
             "best_pct": 19.64,
-            "pct_negative": 42.5
+            "pct_negative": 42.3
           },
           {
             "horizon": 5,
-            "n": 207,
-            "median_pct": 1.33,
-            "p10_pct": -9.11,
-            "p90_pct": 13.36,
+            "n": 208,
+            "median_pct": 1.36,
+            "p10_pct": -9.06,
+            "p90_pct": 13.85,
             "worst_pct": -26.8,
             "best_pct": 49.95,
-            "pct_negative": 44.4
+            "pct_negative": 44.2
           },
           {
             "horizon": 20,
-            "n": 205,
+            "n": 206,
             "median_pct": 2.42,
-            "p10_pct": -14.62,
-            "p90_pct": 29.55,
+            "p10_pct": -14.5,
+            "p90_pct": 29.53,
             "worst_pct": -47.91,
             "best_pct": 106.3,
-            "pct_negative": 41.0
+            "pct_negative": 40.8
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 56.8,
-        "vol_percentile": 61.8,
+        "asof": "2026-12-15",
+        "vol_now_pct": 56.6,
+        "vol_percentile": 61.4,
         "high_vol": false,
-        "corr_now": 0.78,
-        "corr_percentile": 94.7,
+        "corr_now": 0.77,
+        "corr_percentile": 94.4,
         "decoupled": false
       }
     },
     "AVGO": {
       "status": "ok",
-      "n_days": 4366,
+      "n_days": 4367,
       "start": "2009-08-06",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 38.6,
       "max_drawdown_pct": -48.3,
       "beta_nasdaq": 1.27,
@@ -989,7 +989,7 @@
           {
             "level": 0.999,
             "var_pct": 12.25,
-            "es_pct": 17.03
+            "es_pct": 17.02
           }
         ]
       },
@@ -998,36 +998,36 @@
         "r2_pct": 45.2,
         "idiosyncratic_pct": 54.8,
         "status": "ok",
-        "n_obs": 4365
+        "n_obs": 4366
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.622378,
+            "p_value": 0.587413,
             "min_group_n": 819,
             "min_group_n_half": 408,
             "split_half_p": [
-              0.1199,
-              0.7053
+              0.1059,
+              0.7403
             ],
             "split_half_stable": false,
-            "recent_p": 0.2917,
+            "recent_p": 0.3167,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.7552,
+            "q_value": 0.7292,
             "verdict": "rejected"
           },
           {
-            "p_value": 0.182817,
+            "p_value": 0.175824,
             "min_group_n": 17,
             "min_group_n_half": 8,
             "split_half_p": [
               0.1249,
-              0.2737
+              0.2567
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -1036,7 +1036,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.3848,
+            "q_value": 0.374,
             "verdict": "inconclusive"
           }
         ],
@@ -1079,33 +1079,33 @@
           },
           {
             "horizon": 20,
-            "n": 215,
-            "median_pct": 4.28,
-            "p10_pct": -8.88,
-            "p90_pct": 16.15,
+            "n": 216,
+            "median_pct": 4.51,
+            "p10_pct": -8.85,
+            "p90_pct": 16.09,
             "worst_pct": -32.52,
             "best_pct": 56.48,
-            "pct_negative": 29.8
+            "pct_negative": 29.6
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
+        "asof": "2026-12-15",
         "vol_now_pct": 61.9,
-        "vol_percentile": 95.7,
+        "vol_percentile": 95.6,
         "high_vol": true,
-        "corr_now": 0.75,
-        "corr_percentile": 74.2,
+        "corr_now": 0.76,
+        "corr_percentile": 74.9,
         "decoupled": false
       }
     },
     "TSM": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 41.4,
       "max_drawdown_pct": -84.6,
       "beta_nasdaq": 1.12,
@@ -1134,36 +1134,36 @@
         "r2_pct": 44.7,
         "idiosyncratic_pct": 55.3,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.055944,
+            "p_value": 0.058941,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.049,
-              0.021
+              0.044,
+              0.01
             ],
             "split_half_stable": false,
-            "recent_p": 0.3037,
+            "recent_p": 0.3147,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.2517,
+            "q_value": 0.2652,
             "verdict": "rejected"
           },
           {
-            "p_value": 0.393606,
+            "p_value": 0.396603,
             "min_group_n": 27,
             "min_group_n_half": 13,
             "split_half_p": [
               0.1329,
-              0.7742
+              0.7722
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -1172,7 +1172,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.5934,
+            "q_value": 0.5949,
             "verdict": "inconclusive"
           }
         ],
@@ -1211,26 +1211,26 @@
             "p90_pct": 10.88,
             "worst_pct": -26.18,
             "best_pct": 28.31,
-            "pct_negative": 46.4
+            "pct_negative": 45.9
           },
           {
             "horizon": 20,
-            "n": 333,
+            "n": 334,
             "median_pct": 1.65,
-            "p10_pct": -14.4,
-            "p90_pct": 17.67,
+            "p10_pct": -14.42,
+            "p90_pct": 17.57,
             "worst_pct": -40.31,
             "best_pct": 63.89,
-            "pct_negative": 45.3
+            "pct_negative": 45.5
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 59.8,
-        "vol_percentile": 89.9,
+        "asof": "2026-12-15",
+        "vol_now_pct": 59.5,
+        "vol_percentile": 89.7,
         "high_vol": false,
         "corr_now": 0.92,
         "corr_percentile": 99.6,
@@ -1239,9 +1239,9 @@
     },
     "COST": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 26.7,
       "max_drawdown_pct": -53.4,
       "beta_nasdaq": 0.54,
@@ -1270,36 +1270,36 @@
         "r2_pct": 25.3,
         "idiosyncratic_pct": 74.7,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.091908,
+            "p_value": 0.081918,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.1838,
-              0.5485
+              0.1668,
+              0.5115
             ],
             "split_half_stable": false,
-            "recent_p": 0.6174,
+            "recent_p": 0.5664,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.3126,
+            "q_value": 0.2949,
             "verdict": "rejected"
           },
           {
-            "p_value": 0.47952,
+            "p_value": 0.474525,
             "min_group_n": 27,
             "min_group_n_half": 13,
             "split_half_p": [
               0.6993,
-              0.047
+              0.048
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -1308,7 +1308,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.6165,
+            "q_value": 0.6101,
             "verdict": "inconclusive"
           }
         ],
@@ -1364,9 +1364,9 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 19.5,
-        "vol_percentile": 48.7,
+        "asof": "2026-12-15",
+        "vol_now_pct": 19.7,
+        "vol_percentile": 50.1,
         "high_vol": false,
         "corr_now": -0.24,
         "corr_percentile": 1.4,
@@ -1375,16 +1375,16 @@
     },
     "LLY": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 28.1,
       "max_drawdown_pct": -68.3,
       "beta_nasdaq": 0.39,
       "name": "礼来",
       "evt": {
         "status": "ok",
-        "xi": 0.28,
+        "xi": 0.279,
         "tail": "厚尾(ξ>0,极端损失比指数更重)",
         "extremal_index": 0.619,
         "n_exceed": 339,
@@ -1397,7 +1397,7 @@
           {
             "level": 0.999,
             "var_pct": 9.26,
-            "es_pct": 13.2
+            "es_pct": 13.19
           }
         ]
       },
@@ -1406,36 +1406,36 @@
         "r2_pct": 11.6,
         "idiosyncratic_pct": 88.4,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.467532,
+            "p_value": 0.468531,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.1389,
-              0.041
+              0.1349,
+              0.042
             ],
             "split_half_stable": false,
-            "recent_p": 0.1808,
+            "recent_p": 0.2827,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.6165,
+            "q_value": 0.6101,
             "verdict": "rejected"
           },
           {
-            "p_value": 0.451548,
+            "p_value": 0.455544,
             "min_group_n": 27,
             "min_group_n_half": 13,
             "split_half_p": [
               0.2258,
-              0.8332
+              0.8362
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -1444,7 +1444,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.6165,
+            "q_value": 0.6101,
             "verdict": "inconclusive"
           }
         ],
@@ -1500,27 +1500,27 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
+        "asof": "2026-12-15",
         "vol_now_pct": 30.9,
         "vol_percentile": 76.3,
         "high_vol": false,
-        "corr_now": 0.09,
-        "corr_percentile": 11.4,
+        "corr_now": 0.08,
+        "corr_percentile": 10.9,
         "decoupled": false
       }
     },
     "BRK-B": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 21.7,
       "max_drawdown_pct": -53.9,
       "beta_nasdaq": 0.39,
       "name": "伯克希尔",
       "evt": {
         "status": "ok",
-        "xi": 0.213,
+        "xi": 0.212,
         "tail": "厚尾(ξ>0,极端损失比指数更重)",
         "extremal_index": 0.543,
         "n_exceed": 339,
@@ -1532,8 +1532,8 @@
           },
           {
             "level": 0.999,
-            "var_pct": 7.42,
-            "es_pct": 10.07
+            "var_pct": 7.41,
+            "es_pct": 10.06
           }
         ]
       },
@@ -1542,31 +1542,31 @@
         "r2_pct": 20.4,
         "idiosyncratic_pct": 79.6,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.18981,
+            "p_value": 0.157842,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.0919,
-              0.9311
+              0.0909,
+              0.9281
             ],
             "split_half_stable": false,
-            "recent_p": 0.7463,
+            "recent_p": 0.7632,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.3848,
+            "q_value": 0.374,
             "verdict": "rejected"
           },
           {
-            "p_value": 0.108891,
+            "p_value": 0.110889,
             "min_group_n": 27,
             "min_group_n_half": 13,
             "split_half_p": [
@@ -1580,7 +1580,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.3126,
+            "q_value": 0.3071,
             "verdict": "inconclusive"
           }
         ],
@@ -1636,20 +1636,20 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 15.6,
-        "vol_percentile": 48.4,
+        "asof": "2026-12-15",
+        "vol_now_pct": 15.4,
+        "vol_percentile": 46.5,
         "high_vol": false,
-        "corr_now": 0.04,
-        "corr_percentile": 9.4,
+        "corr_now": 0.08,
+        "corr_percentile": 12.1,
         "decoupled": false
       }
     },
     "KO": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 20.3,
       "max_drawdown_pct": -41.6,
       "beta_nasdaq": 0.26,
@@ -1678,27 +1678,27 @@
         "r2_pct": 10.0,
         "idiosyncratic_pct": 90.0,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.283716,
+            "p_value": 0.294705,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.3347,
-              0.3367
+              0.3686,
+              0.3117
             ],
             "split_half_stable": false,
-            "recent_p": 0.2717,
+            "recent_p": 0.2567,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.4643,
+            "q_value": 0.4822,
             "verdict": "rejected"
           },
           {
@@ -1707,7 +1707,7 @@
             "min_group_n_half": 13,
             "split_half_p": [
               0.3067,
-              0.6014
+              0.6004
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -1716,7 +1716,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.3848,
+            "q_value": 0.374,
             "verdict": "inconclusive"
           }
         ],
@@ -1772,21 +1772,21 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 18.4,
-        "vol_percentile": 66.7,
+        "asof": "2026-12-15",
+        "vol_now_pct": 18.2,
+        "vol_percentile": 65.8,
         "high_vol": false,
-        "corr_now": -0.34,
-        "corr_percentile": 1.8,
+        "corr_now": -0.33,
+        "corr_percentile": 2.3,
         "decoupled": true
       }
     },
     "SNDK": {
       "status": "ok",
-      "n_days": 461,
+      "n_days": 462,
       "start": "2025-02-13",
-      "end": "2026-12-14",
-      "ann_vol_pct": 107.1,
+      "end": "2026-12-15",
+      "ann_vol_pct": 107.0,
       "max_drawdown_pct": -74.8,
       "beta_nasdaq": 2.42,
       "name": "闪迪",
@@ -1798,7 +1798,7 @@
         "r2_pct": 28.1,
         "idiosyncratic_pct": 71.9,
         "status": "ok",
-        "n_obs": 460
+        "n_obs": 461
       },
       "patterns": {
         "status": "insufficient"
@@ -1815,9 +1815,9 @@
     },
     "MU": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 57.4,
       "max_drawdown_pct": -98.2,
       "beta_nasdaq": 1.42,
@@ -1832,12 +1832,12 @@
           {
             "level": 0.99,
             "var_pct": 9.51,
-            "es_pct": 12.69
+            "es_pct": 12.68
           },
           {
             "level": 0.999,
             "var_pct": 16.92,
-            "es_pct": 21.03
+            "es_pct": 21.02
           }
         ]
       },
@@ -1846,36 +1846,36 @@
         "r2_pct": 37.9,
         "idiosyncratic_pct": 62.1,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.213786,
+            "p_value": 0.207792,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.3277,
-              0.2957
+              0.3127,
+              0.2787
             ],
             "split_half_stable": false,
-            "recent_p": 0.2537,
+            "recent_p": 0.2547,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.3848,
+            "q_value": 0.374,
             "verdict": "rejected"
           },
           {
-            "p_value": 0.45954,
+            "p_value": 0.460539,
             "min_group_n": 27,
             "min_group_n_half": 13,
             "split_half_p": [
               0.3766,
-              0.4346
+              0.4386
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -1884,7 +1884,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.6165,
+            "q_value": 0.6101,
             "verdict": "inconclusive"
           }
         ],
@@ -1927,40 +1927,40 @@
           },
           {
             "horizon": 20,
-            "n": 335,
-            "median_pct": 3.2,
-            "p10_pct": -20.73,
-            "p90_pct": 28.11,
+            "n": 336,
+            "median_pct": 3.51,
+            "p10_pct": -20.72,
+            "p90_pct": 28.01,
             "worst_pct": -56.89,
             "best_pct": 83.43,
-            "pct_negative": 42.4
+            "pct_negative": 42.3
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 95.7,
-        "vol_percentile": 94.6,
+        "asof": "2026-12-15",
+        "vol_now_pct": 95.6,
+        "vol_percentile": 94.5,
         "high_vol": false,
         "corr_now": 0.83,
-        "corr_percentile": 96.2,
+        "corr_percentile": 96.5,
         "decoupled": false
       }
     },
     "AMD": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 62.3,
       "max_drawdown_pct": -96.6,
       "beta_nasdaq": 1.44,
       "name": "超微",
       "evt": {
         "status": "ok",
-        "xi": 0.121,
+        "xi": 0.12,
         "tail": "厚尾(ξ>0,极端损失比指数更重)",
         "extremal_index": 0.655,
         "n_exceed": 339,
@@ -1982,27 +1982,27 @@
         "r2_pct": 32.9,
         "idiosyncratic_pct": 67.1,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.213786,
+            "p_value": 0.205794,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.5924,
-              0.0819
+              0.5744,
+              0.0829
             ],
             "split_half_stable": false,
-            "recent_p": 0.3027,
+            "recent_p": 0.3197,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.3848,
+            "q_value": 0.374,
             "verdict": "rejected"
           },
           {
@@ -2020,7 +2020,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.5934,
+            "q_value": 0.5949,
             "verdict": "inconclusive"
           }
         ],
@@ -2076,27 +2076,27 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 93.9,
-        "vol_percentile": 94.5,
+        "asof": "2026-12-15",
+        "vol_now_pct": 91.5,
+        "vol_percentile": 93.7,
         "high_vol": false,
-        "corr_now": 0.84,
-        "corr_percentile": 94.4,
+        "corr_now": 0.83,
+        "corr_percentile": 93.9,
         "decoupled": false
       }
     },
     "INTC": {
       "status": "ok",
-      "n_days": 6778,
+      "n_days": 6779,
       "start": "2000-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 42.2,
       "max_drawdown_pct": -82.2,
       "beta_nasdaq": 1.14,
       "name": "英特尔",
       "evt": {
         "status": "ok",
-        "xi": 0.197,
+        "xi": 0.196,
         "tail": "厚尾(ξ>0,极端损失比指数更重)",
         "extremal_index": 0.59,
         "n_exceed": 339,
@@ -2109,7 +2109,7 @@
           {
             "level": 0.999,
             "var_pct": 14.67,
-            "es_pct": 19.62
+            "es_pct": 19.61
           }
         ]
       },
@@ -2118,21 +2118,21 @@
         "r2_pct": 44.9,
         "idiosyncratic_pct": 55.1,
         "status": "ok",
-        "n_obs": 6777
+        "n_obs": 6778
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.002997,
+            "p_value": 0.005994,
             "min_group_n": 1272,
             "min_group_n_half": 635,
             "split_half_p": [
-              0.0619,
-              0.1499
+              0.0609,
+              0.1219
             ],
             "split_half_stable": false,
-            "recent_p": 0.3457,
+            "recent_p": 0.3576,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
@@ -2179,13 +2179,13 @@
         "distribution": [
           {
             "horizon": 1,
-            "n": 338,
-            "median_pct": 0.18,
-            "p10_pct": -3.93,
+            "n": 339,
+            "median_pct": 0.17,
+            "p10_pct": -3.92,
             "p90_pct": 5.6,
             "worst_pct": -26.06,
             "best_pct": 19.52,
-            "pct_negative": 48.2
+            "pct_negative": 48.4
           },
           {
             "horizon": 5,
@@ -2199,33 +2199,33 @@
           },
           {
             "horizon": 20,
-            "n": 332,
-            "median_pct": 1.46,
-            "p10_pct": -17.12,
-            "p90_pct": 19.43,
+            "n": 333,
+            "median_pct": 1.43,
+            "p10_pct": -17.09,
+            "p90_pct": 19.38,
             "worst_pct": -51.2,
             "best_pct": 105.2,
-            "pct_negative": 45.2
+            "pct_negative": 45.3
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 99.5,
-        "vol_percentile": 99.7,
+        "asof": "2026-12-15",
+        "vol_now_pct": 95.7,
+        "vol_percentile": 99.4,
         "high_vol": true,
         "corr_now": 0.76,
-        "corr_percentile": 68.2,
+        "corr_percentile": 66.3,
         "decoupled": false
       }
     },
     "NFLX": {
       "status": "ok",
-      "n_days": 6180,
+      "n_days": 6181,
       "start": "2002-05-23",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 54.1,
       "max_drawdown_pct": -82.0,
       "beta_nasdaq": 0.99,
@@ -2240,12 +2240,12 @@
           {
             "level": 0.99,
             "var_pct": 8.5,
-            "es_pct": 13.93
+            "es_pct": 13.92
           },
           {
             "level": 0.999,
-            "var_pct": 20.92,
-            "es_pct": 33.69
+            "var_pct": 20.91,
+            "es_pct": 33.68
           }
         ]
       },
@@ -2254,27 +2254,27 @@
         "r2_pct": 16.4,
         "idiosyncratic_pct": 83.6,
         "status": "ok",
-        "n_obs": 6179
+        "n_obs": 6180
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.002997,
+            "p_value": 0.000999,
             "min_group_n": 1160,
             "min_group_n_half": 580,
             "split_half_p": [
-              0.004,
-              0.1848
+              0.001,
+              0.1968
             ],
             "split_half_stable": false,
-            "recent_p": 0.6014,
+            "recent_p": 0.5574,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.0432,
+            "q_value": 0.036,
             "verdict": "data_snoop"
           },
           {
@@ -2283,7 +2283,7 @@
             "min_group_n_half": 12,
             "split_half_p": [
               0.2248,
-              0.5794
+              0.5724
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -2307,7 +2307,7 @@
         "width_pct": 48.05,
         "empirical_coverage": 0.968,
         "n_test": 93,
-        "n_windows": 308
+        "n_windows": 309
       },
       "dip_distribution": {
         "status": "ok",
@@ -2348,40 +2348,40 @@
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 32.5,
-        "vol_percentile": 16.1,
+        "asof": "2026-12-15",
+        "vol_now_pct": 32.3,
+        "vol_percentile": 15.5,
         "high_vol": false,
-        "corr_now": 0.29,
-        "corr_percentile": 26.8,
+        "corr_now": 0.27,
+        "corr_percentile": 24.2,
         "decoupled": false
       }
     },
     "HOOD": {
       "status": "ok",
-      "n_days": 1351,
+      "n_days": 1352,
       "start": "2021-07-29",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "ann_vol_pct": 73.6,
       "max_drawdown_pct": -90.2,
       "beta_nasdaq": 1.78,
       "name": "罗宾汉",
       "evt": {
         "status": "ok",
-        "xi": 0.199,
+        "xi": 0.196,
         "tail": "厚尾(ξ>0,极端损失比指数更重)",
         "extremal_index": 0.632,
         "n_exceed": 68,
         "var_es": [
           {
             "level": 0.99,
-            "var_pct": 10.86,
+            "var_pct": 10.87,
             "es_pct": 14.6
           },
           {
             "level": 0.999,
-            "var_pct": 19.61,
-            "es_pct": 25.53
+            "var_pct": 19.59,
+            "es_pct": 25.44
           }
         ]
       },
@@ -2390,27 +2390,27 @@
         "r2_pct": 30.8,
         "idiosyncratic_pct": 69.2,
         "status": "ok",
-        "n_obs": 1350
+        "n_obs": 1351
       },
       "patterns": {
         "status": "ok",
         "tests": [
           {
-            "p_value": 0.112887,
+            "p_value": 0.096903,
             "min_group_n": 253,
             "min_group_n_half": 122,
             "split_half_p": [
-              0.7642,
-              0.04
+              0.7672,
+              0.0589
             ],
             "split_half_stable": false,
-            "recent_p": 0.2428,
+            "recent_p": 0.2048,
             "recent_testable": true,
             "recent_n": 1254,
             "recent_block": null,
             "recent_significant": false,
             "effect": "星期几",
-            "q_value": 0.3126,
+            "q_value": 0.3071,
             "verdict": "rejected"
           },
           {
@@ -2419,7 +2419,7 @@
             "min_group_n_half": 2,
             "split_half_p": [
               0.8711,
-              0.2957
+              0.2867
             ],
             "split_half_stable": false,
             "recent_p": null,
@@ -2428,7 +2428,7 @@
             "recent_block": "structural",
             "recent_significant": false,
             "effect": "月份",
-            "q_value": 0.8631,
+            "q_value": 0.8521,
             "verdict": "inconclusive"
           }
         ],
@@ -2471,25 +2471,25 @@
           },
           {
             "horizon": 20,
-            "n": 65,
-            "median_pct": -3.51,
-            "p10_pct": -23.35,
-            "p90_pct": 23.86,
+            "n": 66,
+            "median_pct": -4.13,
+            "p10_pct": -23.2,
+            "p90_pct": 23.08,
             "worst_pct": -37.44,
             "best_pct": 59.81,
-            "pct_negative": 61.5
+            "pct_negative": 62.1
           }
         ]
       },
       "anomaly": {
         "status": "ok",
         "win": 60,
-        "asof": "2026-12-14",
-        "vol_now_pct": 61.2,
-        "vol_percentile": 41.3,
+        "asof": "2026-12-15",
+        "vol_now_pct": 60.8,
+        "vol_percentile": 40.6,
         "high_vol": false,
-        "corr_now": 0.8,
-        "corr_percentile": 95.5,
+        "corr_now": 0.79,
+        "corr_percentile": 95.4,
         "decoupled": false
       }
     }

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T10:31:38Z",
+  "generated": "2026-12-15T15:40:56Z",
   "date_range": [
     "2000-01-03",
-    "2026-12-14"
+    "2026-12-15"
   ],
   "yield_proxy": "TNX",
   "yield_proxy_note": "combined_prices.csv 里 YIELD_10Y(FRED GS10)是月频序列(全样本仅341点,最大缺口151天≈100交易日)——拿它算「20交易日变化」会被巨大的月度阶梯 ffill 假象污染(21个交易日的窗口里可能0次真实更新或1次跳变)。TNX(CBOE 10年期收益率指数)是日频(全样本6681点,2000-01-03起),与 YIELD_10Y 在两者共有的对齐点上相关系数0.993(几乎同一量,同为百分比单位),故本研究用 TNX 作连续日频10Y收益率代理,YIELD_10Y 仅供交叉核对。这是工程口径选择,不是统计判断——如果换回 YIELD_10Y,「20日变化」的含义会退化成「距上次月度更新以来变化」。",
@@ -31,25 +31,25 @@
     "NASDAQ": {
       "date_range": [
         "2000-01-03",
-        "2026-12-14"
+        "2026-12-15"
       ],
       "base": {
         "20": {
-          "n_days": 6758,
+          "n_days": 6759,
           "up_pct": 62.07,
           "mean_pct": 0.73,
           "median_pct": 1.5,
           "p10_pct": -6.95
         },
         "60": {
-          "n_days": 6718,
-          "up_pct": 65.96,
-          "mean_pct": 2.16,
+          "n_days": 6719,
+          "up_pct": 65.95,
+          "mean_pct": 2.15,
           "median_pct": 3.57,
           "p10_pct": -11.55
         },
         "252": {
-          "n_days": 6526,
+          "n_days": 6527,
           "up_pct": 74.89,
           "mean_pct": 10.51,
           "median_pct": 13.33,
@@ -123,11 +123,11 @@
           "bucket": "high",
           "label": "高档(TNX>4.15%)",
           "horizon": 20,
-          "n_days": 2241,
+          "n_days": 2242,
           "n_episodes_raw": 60,
           "n_independent": 15,
           "too_small_no_ci": false,
-          "up_pct": 54.93,
+          "up_pct": 54.91,
           "mean_pct": -0.18,
           "median_pct": 0.58,
           "p10_pct": -9.58,
@@ -138,13 +138,13 @@
           "diff_mean": -0.91,
           "ci95_mean": [
             -1.6,
-            1.49
+            1.48
           ],
           "ci_vs_base": "overlaps_base",
           "era1_up_pct": 51.93,
           "era1_mean_pct": -0.83,
-          "era2_up_pct": 62.6,
-          "era2_mean_pct": 1.48,
+          "era2_up_pct": 62.5,
+          "era2_mean_pct": 1.47,
           "era_same_sign": false
         },
         {
@@ -161,11 +161,11 @@
           "mean_pct": 4.13,
           "median_pct": 4.93,
           "p10_pct": -6.35,
-          "base_up_pct": 65.96,
-          "base_mean_pct": 2.16,
+          "base_up_pct": 65.95,
+          "base_mean_pct": 2.15,
           "base_median_pct": 3.57,
           "base_p10_pct": -11.55,
-          "diff_mean": 1.97,
+          "diff_mean": 1.98,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 70.62,
@@ -188,11 +188,11 @@
           "mean_pct": 2.96,
           "median_pct": 3.91,
           "p10_pct": -9.24,
-          "base_up_pct": 65.96,
-          "base_mean_pct": 2.16,
+          "base_up_pct": 65.95,
+          "base_mean_pct": 2.15,
           "base_median_pct": 3.57,
           "base_p10_pct": -11.55,
-          "diff_mean": 0.8,
+          "diff_mean": 0.81,
           "ci95_mean": [
             1.45,
             5.97
@@ -210,16 +210,16 @@
           "bucket": "high",
           "label": "高档(TNX>4.15%)",
           "horizon": 60,
-          "n_days": 2201,
+          "n_days": 2202,
           "n_episodes_raw": 60,
           "n_independent": 5,
           "too_small_no_ci": true,
-          "up_pct": 54.38,
-          "mean_pct": -0.69,
+          "up_pct": 54.36,
+          "mean_pct": -0.7,
           "median_pct": 1.16,
           "p10_pct": -18.22,
-          "base_up_pct": 65.96,
-          "base_mean_pct": 2.16,
+          "base_up_pct": 65.95,
+          "base_mean_pct": 2.15,
           "base_median_pct": 3.57,
           "base_p10_pct": -11.55,
           "diff_mean": -2.85,
@@ -227,8 +227,8 @@
           "ci_vs_base": null,
           "era1_up_pct": 47.39,
           "era1_mean_pct": -2.81,
-          "era2_up_pct": 73.43,
-          "era2_mean_pct": 5.08,
+          "era2_up_pct": 73.31,
+          "era2_mean_pct": 5.05,
           "era_same_sign": false
         },
         {
@@ -291,14 +291,14 @@
           "bucket": "high",
           "label": "高档(TNX>4.15%)",
           "horizon": 252,
-          "n_days": 2036,
-          "n_episodes_raw": 52,
+          "n_days": 2037,
+          "n_episodes_raw": 53,
           "n_independent": 2,
           "too_small_no_ci": true,
-          "up_pct": 56.34,
+          "up_pct": 56.36,
           "mean_pct": -1.91,
-          "median_pct": 4.44,
-          "p10_pct": -40.04,
+          "median_pct": 4.42,
+          "p10_pct": -40.03,
           "base_up_pct": 74.89,
           "base_mean_pct": 10.51,
           "base_median_pct": 13.33,
@@ -309,7 +309,7 @@
           "era1_up_pct": 45.09,
           "era1_mean_pct": -8.78,
           "era2_up_pct": 98.83,
-          "era2_mean_pct": 24.06,
+          "era2_mean_pct": 24.01,
           "era_same_sign": false
         }
       ],
@@ -350,14 +350,14 @@
           "bucket": "flat",
           "label": "平档(-10.7~8.7bp)",
           "horizon": 20,
-          "n_days": 2239,
+          "n_days": 2240,
           "n_episodes_raw": 595,
           "n_independent": 74,
           "too_small_no_ci": false,
-          "up_pct": 61.41,
+          "up_pct": 61.38,
           "mean_pct": 0.67,
           "median_pct": 1.24,
-          "p10_pct": -6.41,
+          "p10_pct": -6.4,
           "base_up_pct": 62.07,
           "base_mean_pct": 0.73,
           "base_median_pct": 1.5,
@@ -370,7 +370,7 @@
           "ci_vs_base": "overlaps_base",
           "era1_up_pct": 55.52,
           "era1_mean_pct": -0.21,
-          "era2_up_pct": 65.48,
+          "era2_up_pct": 65.43,
           "era2_mean_pct": 1.28,
           "era_same_sign": false
         },
@@ -418,11 +418,11 @@
           "mean_pct": 2.57,
           "median_pct": 4.44,
           "p10_pct": -13.74,
-          "base_up_pct": 65.96,
-          "base_mean_pct": 2.16,
+          "base_up_pct": 65.95,
+          "base_mean_pct": 2.15,
           "base_median_pct": 3.57,
           "base_p10_pct": -11.55,
-          "diff_mean": 0.41,
+          "diff_mean": 0.42,
           "ci95_mean": [
             -0.08,
             5.58
@@ -448,11 +448,11 @@
           "mean_pct": 2.17,
           "median_pct": 3.4,
           "p10_pct": -10.14,
-          "base_up_pct": 65.96,
-          "base_mean_pct": 2.16,
+          "base_up_pct": 65.95,
+          "base_mean_pct": 2.15,
           "base_median_pct": 3.57,
           "base_p10_pct": -11.55,
-          "diff_mean": 0.01,
+          "diff_mean": 0.02,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 53.22,
@@ -467,28 +467,28 @@
           "bucket": "rising",
           "label": "升档(20日变化>8.7bp)",
           "horizon": 60,
-          "n_days": 2226,
+          "n_days": 2227,
           "n_episodes_raw": 282,
           "n_independent": 13,
           "too_small_no_ci": false,
-          "up_pct": 63.12,
-          "mean_pct": 1.76,
+          "up_pct": 63.09,
+          "mean_pct": 1.75,
           "median_pct": 3.19,
-          "p10_pct": -10.42,
-          "base_up_pct": 65.96,
-          "base_mean_pct": 2.16,
+          "p10_pct": -10.44,
+          "base_up_pct": 65.95,
+          "base_mean_pct": 2.15,
           "base_median_pct": 3.57,
           "base_p10_pct": -11.55,
           "diff_mean": -0.4,
           "ci95_mean": [
             -0.3,
-            3.44
+            3.43
           ],
           "ci_vs_base": "overlaps_base",
           "era1_up_pct": 53.92,
           "era1_mean_pct": 0.48,
-          "era2_up_pct": 70.9,
-          "era2_mean_pct": 2.84,
+          "era2_up_pct": 70.84,
+          "era2_mean_pct": 2.83,
           "era_same_sign": true
         },
         {
@@ -524,25 +524,25 @@
           "bucket": "flat",
           "label": "平档(-10.7~8.7bp)",
           "horizon": 252,
-          "n_days": 2149,
+          "n_days": 2150,
           "n_episodes_raw": 573,
           "n_independent": 1,
           "too_small_no_ci": true,
-          "up_pct": 79.11,
-          "mean_pct": 11.3,
-          "median_pct": 13.09,
+          "up_pct": 79.12,
+          "mean_pct": 11.29,
+          "median_pct": 13.08,
           "p10_pct": -20.4,
           "base_up_pct": 74.89,
           "base_mean_pct": 10.51,
           "base_median_pct": 13.33,
           "base_p10_pct": -26.24,
-          "diff_mean": 0.79,
+          "diff_mean": 0.78,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 69.07,
           "era1_mean_pct": 3.43,
-          "era2_up_pct": 86.55,
-          "era2_mean_pct": 17.13,
+          "era2_up_pct": 86.56,
+          "era2_mean_pct": 17.12,
           "era_same_sign": true
         },
         {
@@ -1351,8 +1351,8 @@
           },
           {
             "start": "2026-03-11",
-            "end": "2026-12-14",
-            "days": 193
+            "end": "2026-12-15",
+            "days": 194
           }
         ]
       },
@@ -2268,29 +2268,29 @@
     "SP500": {
       "date_range": [
         "2000-01-03",
-        "2026-12-14"
+        "2026-12-15"
       ],
       "base": {
         "20": {
-          "n_days": 6758,
-          "up_pct": 62.89,
+          "n_days": 6759,
+          "up_pct": 62.88,
           "mean_pct": 0.59,
           "median_pct": 1.17,
           "p10_pct": -4.88
         },
         "60": {
-          "n_days": 6718,
-          "up_pct": 67.43,
+          "n_days": 6719,
+          "up_pct": 67.42,
           "mean_pct": 1.79,
           "median_pct": 2.95,
           "p10_pct": -7.93
         },
         "252": {
-          "n_days": 6526,
+          "n_days": 6527,
           "up_pct": 75.59,
-          "mean_pct": 7.93,
+          "mean_pct": 7.92,
           "median_pct": 11.1,
-          "p10_pct": -16.7
+          "p10_pct": -16.69
         }
       },
       "level": [
@@ -2308,7 +2308,7 @@
           "mean_pct": 1.12,
           "median_pct": 1.53,
           "p10_pct": -3.32,
-          "base_up_pct": 62.89,
+          "base_up_pct": 62.88,
           "base_mean_pct": 0.59,
           "base_median_pct": 1.17,
           "base_p10_pct": -4.88,
@@ -2338,7 +2338,7 @@
           "mean_pct": 0.46,
           "median_pct": 1.31,
           "p10_pct": -5.85,
-          "base_up_pct": 62.89,
+          "base_up_pct": 62.88,
           "base_mean_pct": 0.59,
           "base_median_pct": 1.17,
           "base_p10_pct": -4.88,
@@ -2360,19 +2360,19 @@
           "bucket": "high",
           "label": "高档(TNX>4.15%)",
           "horizon": 20,
-          "n_days": 2241,
+          "n_days": 2242,
           "n_episodes_raw": 60,
           "n_independent": 15,
           "too_small_no_ci": false,
-          "up_pct": 57.25,
-          "mean_pct": 0.19,
+          "up_pct": 57.23,
+          "mean_pct": 0.18,
           "median_pct": 0.68,
           "p10_pct": -5.23,
-          "base_up_pct": 62.89,
+          "base_up_pct": 62.88,
           "base_mean_pct": 0.59,
           "base_median_pct": 1.17,
           "base_p10_pct": -4.88,
-          "diff_mean": -0.4,
+          "diff_mean": -0.41,
           "ci95_mean": [
             -0.66,
             1.18
@@ -2380,8 +2380,8 @@
           "ci_vs_base": "overlaps_base",
           "era1_up_pct": 54.1,
           "era1_mean_pct": -0.23,
-          "era2_up_pct": 65.29,
-          "era2_mean_pct": 1.26,
+          "era2_up_pct": 65.19,
+          "era2_mean_pct": 1.24,
           "era_same_sign": false
         },
         {
@@ -2398,7 +2398,7 @@
           "mean_pct": 3.1,
           "median_pct": 3.85,
           "p10_pct": -5.02,
-          "base_up_pct": 67.43,
+          "base_up_pct": 67.42,
           "base_mean_pct": 1.79,
           "base_median_pct": 2.95,
           "base_p10_pct": -7.93,
@@ -2425,7 +2425,7 @@
           "mean_pct": 1.56,
           "median_pct": 2.92,
           "p10_pct": -8.57,
-          "base_up_pct": 67.43,
+          "base_up_pct": 67.42,
           "base_mean_pct": 1.79,
           "base_median_pct": 2.95,
           "base_p10_pct": -7.93,
@@ -2447,25 +2447,25 @@
           "bucket": "high",
           "label": "高档(TNX>4.15%)",
           "horizon": 60,
-          "n_days": 2201,
+          "n_days": 2202,
           "n_episodes_raw": 60,
           "n_independent": 5,
           "too_small_no_ci": true,
-          "up_pct": 58.79,
-          "mean_pct": 0.69,
+          "up_pct": 58.76,
+          "mean_pct": 0.68,
           "median_pct": 1.62,
-          "p10_pct": -9.52,
-          "base_up_pct": 67.43,
+          "p10_pct": -9.58,
+          "base_up_pct": 67.42,
           "base_mean_pct": 1.79,
           "base_median_pct": 2.95,
           "base_p10_pct": -7.93,
-          "diff_mean": -1.1,
+          "diff_mean": -1.11,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 51.12,
           "era1_mean_pct": -0.63,
-          "era2_up_pct": 79.7,
-          "era2_mean_pct": 4.26,
+          "era2_up_pct": 79.56,
+          "era2_mean_pct": 4.24,
           "era_same_sign": false
         },
         {
@@ -2483,10 +2483,10 @@
           "median_pct": 14.08,
           "p10_pct": -6.8,
           "base_up_pct": 75.59,
-          "base_mean_pct": 7.93,
+          "base_mean_pct": 7.92,
           "base_median_pct": 11.1,
-          "base_p10_pct": -16.7,
-          "diff_mean": 4.33,
+          "base_p10_pct": -16.69,
+          "diff_mean": 4.34,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 98.82,
@@ -2510,10 +2510,10 @@
           "median_pct": 12.02,
           "p10_pct": -5.92,
           "base_up_pct": 75.59,
-          "base_mean_pct": 7.93,
+          "base_mean_pct": 7.92,
           "base_median_pct": 11.1,
-          "base_p10_pct": -16.7,
-          "diff_mean": 1.98,
+          "base_p10_pct": -16.69,
+          "diff_mean": 1.99,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 80.84,
@@ -2528,25 +2528,25 @@
           "bucket": "high",
           "label": "高档(TNX>4.15%)",
           "horizon": 252,
-          "n_days": 2036,
-          "n_episodes_raw": 52,
+          "n_days": 2037,
+          "n_episodes_raw": 53,
           "n_independent": 2,
           "too_small_no_ci": true,
-          "up_pct": 58.2,
+          "up_pct": 58.22,
           "mean_pct": 0.94,
-          "median_pct": 6.1,
-          "p10_pct": -21.9,
+          "median_pct": 6.09,
+          "p10_pct": -21.89,
           "base_up_pct": 75.59,
-          "base_mean_pct": 7.93,
+          "base_mean_pct": 7.92,
           "base_median_pct": 11.1,
-          "base_p10_pct": -16.7,
-          "diff_mean": -6.99,
+          "base_p10_pct": -16.69,
+          "diff_mean": -6.98,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 47.33,
           "era1_mean_pct": -3.96,
           "era2_up_pct": 99.3,
-          "era2_mean_pct": 19.45,
+          "era2_mean_pct": 19.41,
           "era_same_sign": false
         }
       ],
@@ -2565,7 +2565,7 @@
           "mean_pct": 0.76,
           "median_pct": 1.6,
           "p10_pct": -5.77,
-          "base_up_pct": 62.89,
+          "base_up_pct": 62.88,
           "base_mean_pct": 0.59,
           "base_median_pct": 1.17,
           "base_p10_pct": -4.88,
@@ -2587,19 +2587,19 @@
           "bucket": "flat",
           "label": "平档(-10.7~8.7bp)",
           "horizon": 20,
-          "n_days": 2239,
+          "n_days": 2240,
           "n_episodes_raw": 595,
           "n_independent": 74,
           "too_small_no_ci": false,
-          "up_pct": 63.38,
-          "mean_pct": 0.59,
+          "up_pct": 63.35,
+          "mean_pct": 0.58,
           "median_pct": 1.0,
-          "p10_pct": -4.13,
-          "base_up_pct": 62.89,
+          "p10_pct": -4.14,
+          "base_up_pct": 62.88,
           "base_mean_pct": 0.59,
           "base_median_pct": 1.17,
           "base_p10_pct": -4.88,
-          "diff_mean": 0.0,
+          "diff_mean": -0.01,
           "ci95_mean": [
             -0.1,
             1.14
@@ -2607,8 +2607,8 @@
           "ci_vs_base": "overlaps_base",
           "era1_up_pct": 57.38,
           "era1_mean_pct": 0.04,
-          "era2_up_pct": 67.52,
-          "era2_mean_pct": 0.96,
+          "era2_up_pct": 67.47,
+          "era2_mean_pct": 0.95,
           "era_same_sign": true
         },
         {
@@ -2625,7 +2625,7 @@
           "mean_pct": 0.45,
           "median_pct": 0.97,
           "p10_pct": -4.8,
-          "base_up_pct": 62.89,
+          "base_up_pct": 62.88,
           "base_mean_pct": 0.59,
           "base_median_pct": 1.17,
           "base_p10_pct": -4.88,
@@ -2655,7 +2655,7 @@
           "mean_pct": 1.91,
           "median_pct": 3.16,
           "p10_pct": -9.4,
-          "base_up_pct": 67.43,
+          "base_up_pct": 67.42,
           "base_mean_pct": 1.79,
           "base_median_pct": 2.95,
           "base_p10_pct": -7.93,
@@ -2685,7 +2685,7 @@
           "mean_pct": 1.87,
           "median_pct": 2.83,
           "p10_pct": -6.32,
-          "base_up_pct": 67.43,
+          "base_up_pct": 67.42,
           "base_mean_pct": 1.79,
           "base_median_pct": 2.95,
           "base_p10_pct": -7.93,
@@ -2704,28 +2704,28 @@
           "bucket": "rising",
           "label": "升档(20日变化>8.7bp)",
           "horizon": 60,
-          "n_days": 2226,
+          "n_days": 2227,
           "n_episodes_raw": 282,
           "n_independent": 13,
           "too_small_no_ci": false,
-          "up_pct": 64.91,
+          "up_pct": 64.89,
           "mean_pct": 1.58,
-          "median_pct": 2.71,
-          "p10_pct": -8.18,
-          "base_up_pct": 67.43,
+          "median_pct": 2.7,
+          "p10_pct": -8.19,
+          "base_up_pct": 67.42,
           "base_mean_pct": 1.79,
           "base_median_pct": 2.95,
           "base_p10_pct": -7.93,
           "diff_mean": -0.21,
           "ci95_mean": [
             0.37,
-            2.62
+            2.61
           ],
           "ci_vs_base": "overlaps_base",
           "era1_up_pct": 55.69,
           "era1_mean_pct": 0.75,
-          "era2_up_pct": 72.72,
-          "era2_mean_pct": 2.29,
+          "era2_up_pct": 72.66,
+          "era2_mean_pct": 2.28,
           "era_same_sign": true
         },
         {
@@ -2743,10 +2743,10 @@
           "median_pct": 11.37,
           "p10_pct": -19.64,
           "base_up_pct": 75.59,
-          "base_mean_pct": 7.93,
+          "base_mean_pct": 7.92,
           "base_median_pct": 11.1,
-          "base_p10_pct": -16.7,
-          "diff_mean": -0.67,
+          "base_p10_pct": -16.69,
+          "diff_mean": -0.66,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 62.71,
@@ -2761,24 +2761,24 @@
           "bucket": "flat",
           "label": "平档(-10.7~8.7bp)",
           "horizon": 252,
-          "n_days": 2149,
+          "n_days": 2150,
           "n_episodes_raw": 573,
           "n_independent": 1,
           "too_small_no_ci": true,
-          "up_pct": 79.94,
-          "mean_pct": 8.66,
+          "up_pct": 79.95,
+          "mean_pct": 8.65,
           "median_pct": 10.73,
           "p10_pct": -14.77,
           "base_up_pct": 75.59,
-          "base_mean_pct": 7.93,
+          "base_mean_pct": 7.92,
           "base_median_pct": 11.1,
-          "base_p10_pct": -16.7,
+          "base_p10_pct": -16.69,
           "diff_mean": 0.73,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 70.49,
           "era1_mean_pct": 3.19,
-          "era2_up_pct": 86.95,
+          "era2_up_pct": 86.96,
           "era2_mean_pct": 12.71,
           "era_same_sign": true
         },
@@ -2797,10 +2797,10 @@
           "median_pct": 11.32,
           "p10_pct": -14.43,
           "base_up_pct": 75.59,
-          "base_mean_pct": 7.93,
+          "base_mean_pct": 7.92,
           "base_median_pct": 11.1,
-          "base_p10_pct": -16.7,
-          "diff_mean": 0.08,
+          "base_p10_pct": -16.69,
+          "diff_mean": 0.09,
           "ci95_mean": null,
           "ci_vs_base": null,
           "era1_up_pct": 69.51,
@@ -3588,8 +3588,8 @@
           },
           {
             "start": "2026-03-11",
-            "end": "2026-12-14",
-            "days": 193
+            "end": "2026-12-15",
+            "days": 194
           }
         ]
       },
@@ -4535,7 +4535,7 @@
         "means_pct": [
           4.13,
           2.96,
-          -0.69
+          -0.7
         ]
       },
       {
@@ -4546,7 +4546,7 @@
         "means_pct": [
           2.57,
           2.17,
-          1.76
+          1.75
         ]
       },
       {
@@ -4567,7 +4567,7 @@
         "monotonic": false,
         "means_pct": [
           10.48,
-          11.3,
+          11.29,
           10.17
         ]
       },
@@ -4579,7 +4579,7 @@
         "means_pct": [
           1.12,
           0.46,
-          0.19
+          0.18
         ]
       },
       {
@@ -4589,7 +4589,7 @@
         "monotonic": true,
         "means_pct": [
           0.76,
-          0.59,
+          0.58,
           0.45
         ]
       },
@@ -4601,7 +4601,7 @@
         "means_pct": [
           3.1,
           1.56,
-          0.69
+          0.68
         ]
       },
       {
@@ -4633,7 +4633,7 @@
         "monotonic": false,
         "means_pct": [
           7.26,
-          8.66,
+          8.65,
           8.01
         ]
       }
@@ -4645,7 +4645,7 @@
         "bucket": "high",
         "horizon": 20,
         "era1_mean_pct": -0.83,
-        "era2_mean_pct": 1.48
+        "era2_mean_pct": 1.47
       },
       {
         "asset": "NASDAQ",
@@ -4661,7 +4661,7 @@
         "bucket": "high",
         "horizon": 60,
         "era1_mean_pct": -2.81,
-        "era2_mean_pct": 5.08
+        "era2_mean_pct": 5.05
       },
       {
         "asset": "NASDAQ",
@@ -4677,7 +4677,7 @@
         "bucket": "high",
         "horizon": 252,
         "era1_mean_pct": -8.78,
-        "era2_mean_pct": 24.06
+        "era2_mean_pct": 24.01
       },
       {
         "asset": "SP500",
@@ -4685,7 +4685,7 @@
         "bucket": "high",
         "horizon": 20,
         "era1_mean_pct": -0.23,
-        "era2_mean_pct": 1.26
+        "era2_mean_pct": 1.24
       },
       {
         "asset": "SP500",
@@ -4701,7 +4701,7 @@
         "bucket": "high",
         "horizon": 60,
         "era1_mean_pct": -0.63,
-        "era2_mean_pct": 4.26
+        "era2_mean_pct": 4.24
       },
       {
         "asset": "SP500",
@@ -4709,7 +4709,7 @@
         "bucket": "high",
         "horizon": 252,
         "era1_mean_pct": -3.96,
-        "era2_mean_pct": 19.45
+        "era2_mean_pct": 19.41
       }
     ],
     "low_independent": [
