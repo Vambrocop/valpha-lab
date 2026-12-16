@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:41:05Z",
+  "generated": "2026-12-16T06:18:44Z",
   "source": "LLM 据真实算出的因子对 SPY 未来 5 交易日方向出判断 → 前向公开计分",
   "model": "gemini-2.5-flash-lite",
   "symbol": "SPY",
@@ -34,19 +34,30 @@
       "n_settled": 8,
       "n_hit": 1
     },
-    "n_pending": 6,
+    "n_pending": 7,
     "n_dropped": 0
   },
   "latest": {
-    "pred_date": "2026-12-15",
+    "pred_date": "2026-12-16",
     "direction": "中性",
     "confidence": "低",
-    "reason": "波动率偏高提示偏防御，但信用利差偏低和个股共动偏低提示市场相对健康，纳指方向信号无明显优势，综合判断为中性。",
+    "reason": "波动率偏高，收益率曲线正斜率偏平，信用利差偏低，个股共动偏低，纳指方向信号无样本外edge。",
     "settled": false,
     "hit": false,
     "ret_pct": null
   },
   "recent": [
+    {
+      "pred_date": "2026-12-16",
+      "direction": "中性",
+      "confidence": "低",
+      "reason": "波动率偏高，收益率曲线正斜率偏平，信用利差偏低，个股共动偏低，纳指方向信号无样本外edge。",
+      "settled": false,
+      "dropped": false,
+      "bucket": "",
+      "ret_pct": null,
+      "hit": false
+    },
     {
       "pred_date": "2026-12-15",
       "direction": "中性",
@@ -474,17 +485,6 @@
       "dropped": false,
       "bucket": "中性",
       "ret_pct": 0.432,
-      "hit": true
-    },
-    {
-      "pred_date": "2026-10-20",
-      "direction": "中性",
-      "confidence": "低",
-      "reason": "波动率中性，收益率曲线偏平，信用利差偏低，个股共动偏低，纳指方向信号无明显优势。",
-      "settled": true,
-      "dropped": false,
-      "bucket": "中性",
-      "ret_pct": -0.153,
       "hit": true
     }
   ],
