@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T09:35:28Z",
+  "generated": "2026-12-16T21:30:31Z",
   "method": "标签置换检验(permutation)；三态：真实/未显现/无定论(检验力不足)；并做 Benjamini-Hochberg 多重检验校正(q_value)——测了多个效应需控假发现率",
   "n_perm": 1000,
   "seed": 20260613,
@@ -8,8 +8,8 @@
   "data": {
     "source": "S&P 500 (^GSPC)",
     "start": "1928-01-03",
-    "end": "2026-12-14",
-    "n_daily": 24855
+    "end": "2026-12-16",
+    "n_daily": 24857
   },
   "tests": [
     {
@@ -20,18 +20,18 @@
       "stat": "组间平方和(日均收益)",
       "min_group_n": 3574,
       "detail": "周三最高 / 周一最低",
-      "real": 0.0031999386,
+      "real": 0.0032063845,
       "p_value": 0.000999,
       "mc_x": 0,
       "mc_n": 1000,
-      "null_p95": 0.0009790766,
+      "null_p95": 0.0010090909,
       "power": {
         "years_to_power": 0,
         "outlook": "powered",
         "outlook_zh": "样本已足够",
         "outlook_en": "adequately powered"
       },
-      "recent_p": 0.811189,
+      "recent_p": 0.815185,
       "recent_significant": false,
       "recent_min_group_n": 1273,
       "recent_power": {
@@ -59,11 +59,11 @@
       "stat": "组间平方和(月均收益)",
       "min_group_n": 99,
       "detail": "7月最高 / 9月最低",
-      "real": 0.0624119619,
+      "real": 0.0623960697,
       "p_value": 0.022977,
       "mc_x": 22,
       "mc_n": 1000,
-      "null_p95": 0.0559351312,
+      "null_p95": 0.0559440372,
       "power": {
         "years_to_power": 0,
         "outlook": "powered",
@@ -158,18 +158,18 @@
       "stat": "节前均值 - 其余均值(单边)",
       "min_group_n": 264,
       "detail": "节前交易日 n=264",
-      "real": 0.001055092,
-      "p_value": 0.083916,
-      "mc_x": 83,
+      "real": 0.0010553717,
+      "p_value": 0.084915,
+      "mc_x": 84,
       "mc_n": 1000,
-      "null_p95": 0.001241545,
+      "null_p95": 0.0012303251,
       "power": {
         "years_to_power": 0,
         "outlook": "powered",
         "outlook_zh": "样本已足够",
         "outlook_en": "adequately powered"
       },
-      "recent_p": 0.148851,
+      "recent_p": 0.121878,
       "recent_significant": false,
       "recent_min_group_n": 246,
       "recent_power": {
@@ -180,12 +180,12 @@
       },
       "status": "rejected",
       "passed": false,
-      "verdict": "✗ 未显现：充分样本下仍不显著 (p=0.084)",
+      "verdict": "✗ 未显现：充分样本下仍不显著 (p=0.085)",
       "panel_en": "Holiday effect (pre-holiday)",
       "scope_en": "Daily S&P500 1998+",
       "claim_en": "The last trading day before a holiday is bullish on average",
       "detail_en": "pre-holiday trading days n=264",
-      "q_value": 0.1259,
+      "q_value": 0.1274,
       "fdr_significant_05": false,
       "fdr_significant_10": false
     },
@@ -197,11 +197,11 @@
       "stat": "区间均值 - 其余均值(单边)",
       "min_group_n": 530,
       "detail": "区间交易日 n=530",
-      "real": 0.0018084898,
+      "real": 0.0018085678,
       "p_value": 0.001998,
       "mc_x": 1,
       "mc_n": 1000,
-      "null_p95": 0.0008679097,
+      "null_p95": 0.0008329249,
       "power": {
         "years_to_power": 0,
         "outlook": "powered",

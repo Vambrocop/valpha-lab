@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:38:26Z",
-  "as_of": "2026-12-15",
+  "generated": "2026-12-16T21:35:49Z",
+  "as_of": "2026-12-16",
   "composite_start": "2000-09-28",
   "components_used": [
     "momentum",
@@ -10,8 +10,8 @@
   ],
   "min_stretches_ci": 8,
   "current": {
-    "composite": 18.1,
-    "band": "extreme_fear",
+    "composite": 33.1,
+    "band": "fear",
     "components": [
       {
         "name": "momentum",
@@ -19,8 +19,8 @@
         "label_en": "Momentum",
         "definition_zh": "SP500 相对 125 日均线偏离(+10%→100,−10%→0)",
         "definition_en": "SP500 vs its 125-day moving average (+10% -> 100, -10% -> 0)",
-        "raw_value": -0.0871,
-        "subscore": 6.44,
+        "raw_value": -0.076,
+        "subscore": 12.01,
         "available": true
       },
       {
@@ -29,9 +29,9 @@
         "label_en": "Volatility (inverted)",
         "definition_zh": "VIX 在过去 252 日中的分位(越低越贪婪)",
         "definition_en": "VIX's percentile over the trailing 252 days (lower VIX = greedier)",
-        "raw_value": null,
-        "subscore": null,
-        "available": false
+        "raw_value": 0.8651,
+        "subscore": 13.49,
+        "available": true
       },
       {
         "name": "term_structure",
@@ -39,9 +39,9 @@
         "label_en": "Term structure",
         "definition_zh": "VIX3M − VIX(contango 正=贪婪;仅 VIX3M 可得日,2006-07 起)",
         "definition_en": "VIX3M minus VIX (positive/contango = greedy; only on days VIX3M exists, from 2006-07)",
-        "raw_value": null,
-        "subscore": null,
-        "available": false
+        "raw_value": 0.75,
+        "subscore": 57.5,
+        "available": true
       },
       {
         "name": "risk_appetite",
@@ -49,8 +49,8 @@
         "label_en": "Risk appetite",
         "definition_zh": "SP500 20 日收益 − 黄金 20 日收益(仅 GOLD 可得日)",
         "definition_en": "SP500 20-day return minus gold's 20-day return (only on days GOLD data exists)",
-        "raw_value": -0.0407,
-        "subscore": 29.66,
+        "raw_value": -0.0014,
+        "subscore": 49.29,
         "available": true
       }
     ]
@@ -65,7 +65,7 @@
         "n_independent": 39,
         "up_pct": 58.78,
         "mean_pct": 0.78,
-        "base_up_pct": 63.41,
+        "base_up_pct": 63.4,
         "base_mean_pct": 0.61,
         "diff_mean": 0.17,
         "ci95_mean": [
@@ -84,9 +84,9 @@
         "n_independent": 27,
         "up_pct": 65.62,
         "mean_pct": 2.64,
-        "base_up_pct": 67.94,
-        "base_mean_pct": 1.87,
-        "diff_mean": 0.77,
+        "base_up_pct": 67.93,
+        "base_mean_pct": 1.86,
+        "diff_mean": 0.78,
         "ci95_mean": [
           -0.14,
           6.58
@@ -98,14 +98,14 @@
       {
         "band": "fear",
         "horizon": 20,
-        "n_days": 1065,
+        "n_days": 1066,
         "n_stretches": 227,
         "n_independent": 69,
-        "up_pct": 62.72,
-        "mean_pct": 0.83,
-        "base_up_pct": 63.41,
+        "up_pct": 62.66,
+        "mean_pct": 0.82,
+        "base_up_pct": 63.4,
         "base_mean_pct": 0.61,
-        "diff_mean": 0.22,
+        "diff_mean": 0.21,
         "ci95_mean": [
           0.05,
           1.76
@@ -122,9 +122,9 @@
         "n_independent": 31,
         "up_pct": 63.96,
         "mean_pct": 1.72,
-        "base_up_pct": 67.94,
-        "base_mean_pct": 1.87,
-        "diff_mean": -0.15,
+        "base_up_pct": 67.93,
+        "base_mean_pct": 1.86,
+        "diff_mean": -0.14,
         "ci95_mean": [
           -0.57,
           5.06
@@ -141,7 +141,7 @@
         "n_independent": 95,
         "up_pct": 62.17,
         "mean_pct": 0.28,
-        "base_up_pct": 63.41,
+        "base_up_pct": 63.4,
         "base_mean_pct": 0.61,
         "diff_mean": -0.33,
         "ci95_mean": [
@@ -160,9 +160,9 @@
         "n_independent": 20,
         "up_pct": 67.52,
         "mean_pct": 1.45,
-        "base_up_pct": 67.94,
-        "base_mean_pct": 1.87,
-        "diff_mean": -0.42,
+        "base_up_pct": 67.93,
+        "base_mean_pct": 1.86,
+        "diff_mean": -0.41,
         "ci95_mean": [
           -0.95,
           3.83
@@ -179,7 +179,7 @@
         "n_independent": 39,
         "up_pct": 63.41,
         "mean_pct": 0.53,
-        "base_up_pct": 63.41,
+        "base_up_pct": 63.4,
         "base_mean_pct": 0.61,
         "diff_mean": -0.08,
         "ci95_mean": [
@@ -198,9 +198,9 @@
         "n_independent": 10,
         "up_pct": 67.49,
         "mean_pct": 1.67,
-        "base_up_pct": 67.94,
-        "base_mean_pct": 1.87,
-        "diff_mean": -0.2,
+        "base_up_pct": 67.93,
+        "base_mean_pct": 1.86,
+        "diff_mean": -0.19,
         "ci95_mean": [
           -0.42,
           2.52
@@ -217,7 +217,7 @@
         "n_independent": 56,
         "up_pct": 67.12,
         "mean_pct": 0.75,
-        "base_up_pct": 63.41,
+        "base_up_pct": 63.4,
         "base_mean_pct": 0.61,
         "diff_mean": 0.14,
         "ci95_mean": [
@@ -231,17 +231,17 @@
       {
         "band": "extreme_greed",
         "horizon": 60,
-        "n_days": 1302,
+        "n_days": 1303,
         "n_stretches": 73,
         "n_independent": 25,
-        "up_pct": 73.58,
-        "mean_pct": 2.3,
-        "base_up_pct": 67.94,
-        "base_mean_pct": 1.87,
+        "up_pct": 73.52,
+        "mean_pct": 2.29,
+        "base_up_pct": 67.93,
+        "base_mean_pct": 1.86,
         "diff_mean": 0.43,
         "ci95_mean": [
-          0.91,
-          3.07
+          0.9,
+          3.06
         ],
         "ci_differs_base": false,
         "too_small_no_ci": false,
